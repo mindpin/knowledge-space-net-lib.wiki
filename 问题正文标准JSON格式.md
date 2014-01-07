@@ -1,7 +1,7 @@
 问题正文指问题JSON表达方式中的content部分。<br/>
 例如[[HTTP API]]中的：
 
-···
+```
 url
   /knowledge_nets/:net_id/knowledge_nodes/:id/get_random_question
 method
@@ -22,7 +22,7 @@ response
     ],
     :answer => question.answer
   }
-···
+```
 
 在服务端，这部分内容由：
 ```ruby

@@ -14,7 +14,6 @@
 
 
 <h2 id="user_login">用户登录(登陆成功时返回的信息包括用户姓名头像信息)</h2>
-
 ```
 url
   /account/sign_in
@@ -38,7 +37,7 @@ response
   end
 ```
 
-## 2 用户登出
+<h2 id="user_logout">用户登出</h2>
 ```
 url
   /account/sign_out
@@ -50,7 +49,7 @@ response
   end
 ```
 
-## 3 知识网列表
+<h2 id="net_list">知识网列表(切换知识网时的列表)</h2>
 ```
 url
   /knowledge_nets/list
@@ -68,8 +67,7 @@ response
   end
 ```
 
-## 4 用户某个知识网的经验状态
-
+<h2 id="net_user_exp">用户某个知识网的经验状态</h2>
 获取当前登陆用户的某一个知识网的经验状态
 ```
 url
@@ -84,7 +82,7 @@ response
   }
 ```
 
-## 5 用户某个知识单元网状图
+<h2 id="net_sets">用户某个知识单元网状图</h2>
 根据该API获取的数据，就可以显示出当前登陆用户可以看到的知识单元网状图
 
 包括单元是否解锁信息,是否学习信息
@@ -130,10 +128,7 @@ response
 }
 ```
 
-
-
-
-## 6 知识单元下的节点列表
+<h2 id="set_nodes">知识单元下的节点列表</h2>
 获取显示当前登陆用户可以看到的某个知识单元下的知识节点列表数据
 包括单元是否解锁信息,是否学习信息
 ```
@@ -164,8 +159,7 @@ response
 }
 ```
 
-
-## 7 随机获得一个节点下的一个练习题
+<h2 id="random_question">随机获得一个节点下的一个练习题</h2>
 ```
 url
   /knowledge_nets/:net_id/knowledge_nodes/:id/get_random_question
@@ -189,7 +183,7 @@ response
   }
 ```
 
-## 7.1 随机获得一个节点下的13个练习题
+<h2 id="random_questions">随机获得一个节点下的13个练习题</h2>
 ```
 url
   /knowledge_nets/:net_id/knowledge_nodes/:id/get_random_questions
@@ -215,10 +209,8 @@ response
     ...
   ]
 ```
-## 8 练习失败
-练习失败目前没有任何数据操作，暂时不需要提供 HTTP API
 
-## 9 练习成功
+<h2 id="test_success">练习成功</h2>
 ```
 url
   /knowledge_nets/:net_id/knowledge_nodes/:id/test_success

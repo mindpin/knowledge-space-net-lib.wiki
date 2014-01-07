@@ -1,4 +1,29 @@
 问题正文指问题JSON表达方式中的content部分。<br/>
+例如[[HTTP API]]中的：
+
+···
+url
+  /knowledge_nets/:net_id/knowledge_nodes/:id/get_random_question
+method
+  get
+params
+  except_ids "id1,id2,id3"
+response
+  {
+    :node_id => "node-31",
+    :id      => question.id,
+    :kind    => question.kind,
+    :content => question.content,
+    :choices => [
+      "",
+      "",
+      "",
+      ""
+    ],
+    :answer => question.answer
+  }
+···
+
 在服务端，这部分内容由：
 ```ruby
 question.make_content
@@ -44,6 +69,10 @@ question.make_content
   }
   // 将来扩充的其他类型内容
 ]
+```
+content是一个数组，将不同类型的内容按照顺序依次排列下来。例如：
+```
+[图片, 图片, 代码段, 文字]
 ```
 
 #### 代码段

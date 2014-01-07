@@ -202,12 +202,13 @@ response
 ```
 
 ## 7.1 随机获得一个节点下的13个练习题
+```
 url
   /knowledge_nets/:net_id/knowledge_nodes/:id/get_random_questions
 method
   get
 response
-```
+
   [
     {
       :node_id => "node-31",

@@ -57,7 +57,7 @@ question.make_content
 }
 ```
 
-**lang** 是代码段对应的语言，例如 ruby, javascript, python 等 (小写)
+**lang** 是代码段对应的语言，例如 ruby, javascript, python 等 (小写)<br/>
 **formatted_code_content** 是一个代码段经过[[代码段格式化脚本]]处理过后生成的结构化信息，用于在Android客户端中被[[RichCodeTextView]]解析以生成代码高亮文本区块。
 
 #### 文本

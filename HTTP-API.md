@@ -172,7 +172,7 @@ response
     :node_id => "node-31",
     :id      => question.id,
     :kind    => question.kind,
-    :content => question.content,
+    :content => question.make_content,
     :choices => [
       "",
       "",
@@ -196,7 +196,7 @@ response
       :node_id => "node-31",
       :id      => question.id,
       :kind    => question.kind,
-      :content => question.content,
+      :content => question.make_content,
       :choices => [
         "",
         "",

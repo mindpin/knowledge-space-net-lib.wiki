@@ -137,7 +137,7 @@ response
 包括单元是否解锁信息,是否学习信息
 ```
 url
-  /knowledge_nets/:net_id/knowledge_sets/:id
+  /knowledge_nets/:knowledge_net_id/knowledge_sets/:id
 method
   get
 response
@@ -174,7 +174,7 @@ response
 <h2 id="random_question">随机获得一个节点下的一个练习题</h2>
 ```
 url
-  /knowledge_nets/:net_id/knowledge_nodes/:id/get_random_question
+  /knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/get_random_question
 method
   get
 params
@@ -198,7 +198,7 @@ response
 <h2 id="random_questions">随机获得一个节点下的13个练习题</h2>
 ```
 url
-  /knowledge_nets/:net_id/knowledge_nodes/:id/get_random_questions
+  /knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/get_random_questions
 method
   get
 response
@@ -225,7 +225,7 @@ response
 <h2 id="test_success">练习成功</h2>
 ```
 url
-  /knowledge_nets/:net_id/knowledge_nodes/:id/test_success
+  /knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/test_success
 method
   POST
 response

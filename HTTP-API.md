@@ -88,12 +88,14 @@ response
 包括单元是否解锁信息,是否学习信息
 ```
 url
-  /knowledge_nets/:id/sets
+  /knowledge_nets/:id
 method
   get
 response
 
 {
+  :id   => net.id,
+  :name => net.name,
   :sets =>  [
     {
       :id   => set.id,
@@ -101,7 +103,9 @@ response
       :icon -> set.icon,
       :deep => set.deep
       :is_unlocked => true,
-      :is_learned  => true
+      :is_learned  => true,
+      :node_count  => 5,
+      :learned_node_count => 1
     },
     ...
   ],

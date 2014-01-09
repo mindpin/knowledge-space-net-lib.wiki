@@ -137,11 +137,19 @@ response
 包括单元是否解锁信息,是否学习信息
 ```
 url
-  /knowledge_nets/:net_id/knowledge_sets/:id/nodes
+  /knowledge_nets/:net_id/knowledge_sets/:id
 method
   get
 response
 {
+  :id   => id,
+  :name => name,
+  :icon => icon,
+  :deep => deep,
+  :is_unlocked => is_unlocked?(user),
+  :is_learned  => is_learned?(user),
+  :node_count  => nodes.count,
+  :learned_node_count => learned_node_count(user),
   :nodes => [
     {
       :id       => node.id,

@@ -85,7 +85,7 @@ response
 <h2 id="net_sets">用户某个知识单元网状图</h2>
 根据该API获取的数据，就可以显示出当前登陆用户可以看到的知识单元网状图
 
-包括单元是否解锁信息,是否学习信息
+包括单元是否解锁信息,是否学习信息,用户的经验状态
 ```
 url
   /knowledge_nets/:id
@@ -94,6 +94,11 @@ method
 response
 
 {
+  :exp_status => {
+                    :level            => status.level,
+                    :level_up_exp_num => status.level_up_exp_num,
+                    :exp_num          => status.exp_num
+                  },
   :id   => net.id,
   :name => net.name,
   :sets =>  [

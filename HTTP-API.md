@@ -107,8 +107,7 @@ response
       :id   => set.id,
       :name => set.name,
       :icon -> set.icon,
-      :deep => set.deep
-      :is_unlocked => true,
+      :deep => set.deep,
       :is_learned  => true,
       :node_count  => 5,
       :learned_node_count => 1
@@ -119,7 +118,6 @@ response
     {
       :id => checkpoint.id,
       :learned_sets => ["set-1","set-2"],
-      :is_unlocked => true,
       :is_learned  => true
     },
     ...
@@ -152,7 +150,6 @@ response
   :name => name,
   :icon => icon,
   :deep => deep,
-  :is_unlocked => is_unlocked?(user),
   :is_learned  => is_learned?(user),
   :node_count  => nodes.count,
   :learned_node_count => learned_node_count(user),
@@ -162,7 +159,6 @@ response
       :name     => node.name,
       :desc     => node.desc,
       :required => node.required,
-      :is_unlocked => true,
       :is_learned  => true
     },
     ...

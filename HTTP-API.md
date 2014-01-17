@@ -232,7 +232,21 @@ method
   POST
 response
   {
-    :learned_ids  => ['node-1','set-1','checkpoint-1'],
+    :learned_ids  => [
+      {
+        :id   => 'node-1',
+        :type => 'KnowledgeNode'
+      },
+      {
+        :id   => 'set-1',
+        :type => 'KnowledgeSet'
+      },
+      {
+        :id   => 'checkpoint-1',
+        :type => 'KnowledgeCheckpoint'
+      },
+      ...
+    ],
     :add_exp_num  => num, # 本次练习获取的经验值
     :history_info => [1, 2, 3, 4, 5] # 最近五天每天获取的经验值
   }

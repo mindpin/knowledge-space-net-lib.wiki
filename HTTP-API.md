@@ -4,6 +4,7 @@
 ====
 - [用户登录(登陆成功时返回的信息包括用户姓名头像信息)](#user_login)
 - [用户登出](#user_logout)
+- [用户信息](#user_profile)
 - [知识网列表(切换知识网时的列表)](#net_list)
 - [用户某个知识网的经验状态](#net_user_exp)
 - [用户某个知识单元网状图](#net_sets)
@@ -64,6 +65,28 @@ response
       },
       ...
     ]
+  end
+```
+
+<h2 id="user_profile">用户信息</h2>
+获取当前登陆用户的用户信息
+```
+url
+  /user/profile
+method
+  get
+response
+  if status == 200
+    {
+      :id       => user.id,
+      :name => user.name,
+      :login => user.login,
+      :email => user.email,
+      :avatar => user.avatar.url
+    }
+  end
+  if status == 401
+    {:sign_in => 'failure'}
   end
 ```
 

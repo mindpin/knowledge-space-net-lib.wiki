@@ -41,7 +41,7 @@ response
 <h2 id="user_logout">用户登出</h2>
 ```
 url
-  /account/sign_out
+  /api/account/sign_out
 method
   get  
 response

@@ -17,7 +17,7 @@
 <h2 id="user_login">用户登录(登陆成功时返回的信息包括用户姓名头像信息)</h2>
 ```
 url
-  /account/sign_in
+  /api/account/sign_in
 method
   post
 params
@@ -53,7 +53,7 @@ response
 <h2 id="net_list">知识网列表(切换知识网时的列表)</h2>
 ```
 url
-  /knowledge_nets/list
+  /api/knowledge_nets/list
 method
   get
 response
@@ -72,7 +72,7 @@ response
 获取当前登陆用户的用户信息
 ```
 url
-  /user/profile
+  /api/user/profile
 method
   get
 response
@@ -94,7 +94,7 @@ response
 获取当前登陆用户的某一个知识网的经验状态
 ```
 url
-  /knowledge_nets/:id/exp_info
+  /api/knowledge_nets/:id/exp_info
 method
   get
 response
@@ -111,7 +111,7 @@ response
 包括单元是否解锁信息,是否学习信息,用户的经验状态
 ```
 url
-  /knowledge_nets/:id
+  /api/knowledge_nets/:id
 method
   get
 response
@@ -159,7 +159,7 @@ response
 包括单元是否解锁信息,是否学习信息
 ```
 url
-  /knowledge_nets/:knowledge_net_id/knowledge_sets/:id
+  /api/knowledge_nets/:knowledge_net_id/knowledge_sets/:id
 method
   get
 response
@@ -194,7 +194,7 @@ response
 <h2 id="random_question">随机获得一个节点下的一个练习题</h2>
 ```
 url
-  /knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/get_random_question
+  /api/knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/get_random_question
 method
   get
 params
@@ -218,7 +218,7 @@ response
 <h2 id="random_questions">随机获得一个节点下的13个练习题</h2>
 ```
 url
-  /knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/get_random_questions
+  /api/knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/get_random_questions
 method
   get
 response
@@ -245,7 +245,7 @@ response
 <h2 id="test_success">练习成功</h2>
 ```
 url
-  /knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/test_success
+  /api/knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/test_success
 method
   POST
 response

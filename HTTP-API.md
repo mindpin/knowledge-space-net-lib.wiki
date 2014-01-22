@@ -12,6 +12,7 @@
 - [随机获得一个节点下的一个练习题](#random_question)
 - [随机获得一个节点下的13个练习题](#random_questions)
 - [练习成功](#test_success)
+- [概念列表](#concept_list)
 
 
 <h2 id="user_login">用户登录(登陆成功时返回的信息包括用户姓名头像信息)</h2>
@@ -267,5 +268,49 @@ response
     ],
     :add_exp_num  => num, # 本次练习获取的经验值
     :history_info => [1, 2, 3, 4, 5] # 最近五天每天获取的经验值
+  }
+```
+
+<h2 id="concept_list">概念列表</h2>
+url
+  /knowledge_net/:knowledge_net_id/concepts
+method
+  get
+params
+  is_learned # true
+  is_unlocked # true
+response
+```
+  {
+    :learned_concepts => [
+      {
+        :name => '...',           // 概念名
+        :desc => '...',           // 概念描述
+        :is_learned => true,      // 是否已学 true or false
+        :is_unlocked => true,
+        :practicing_count => 12,  // 练习次数（正确+错误）
+      },
+      ...
+    ],
+    :can_learn_concepts => [
+      {
+        :name => '...',           // 概念名
+        :desc => '...',           // 概念描述
+        :is_learned => false,      // 是否已学 true or false
+        :is_unlocked => true,
+        :practicing_count => 12,  // 练习次数（正确+错误）
+      },
+      ...
+    ],
+    :locked_concepts => [
+      {
+        :name => '...',           // 概念名
+        :desc => '...',           // 概念描述
+        :is_learned => false,      // 是否已学 true or false
+        :is_unlocked => false,
+        :practicing_count => 12,  // 练习次数（正确+错误）
+      },
+      ...
+    ]
   }
 ```

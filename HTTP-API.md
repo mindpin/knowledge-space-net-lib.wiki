@@ -274,7 +274,7 @@ response
 <h2 id="concept_list">概念列表</h2>
 ```
 url
-  /knowledge_net/:knowledge_net_id/concepts
+  /knowledge_nets/:knowledge_net_id/concepts
 method
   get
 params

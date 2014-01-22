@@ -278,40 +278,18 @@ url
 method
   get
 params
-  is_learned # true
-  is_unlocked # true
+  is_learned # true || false
+  is_unlocked # true || false
 response
 
+[
   {
-    :learned_concepts => [
-      {
-        :name => '...',           // 概念名
-        :desc => '...',           // 概念描述
-        :is_learned => true,      // 是否已学 true or false
-        :is_unlocked => true,
-        :practicing_count => 12,  // 练习次数（正确+错误）
-      },
-      ...
-    ],
-    :can_learn_concepts => [
-      {
-        :name => '...',           // 概念名
-        :desc => '...',           // 概念描述
-        :is_learned => false,      // 是否已学 true or false
-        :is_unlocked => true,
-        :practicing_count => 12,  // 练习次数（正确+错误）
-      },
-      ...
-    ],
-    :locked_concepts => [
-      {
-        :name => '...',           // 概念名
-        :desc => '...',           // 概念描述
-        :is_learned => false,      // 是否已学 true or false
-        :is_unlocked => false,
-        :practicing_count => 12,  // 练习次数（正确+错误）
-      },
-      ...
-    ]
-  }
+    :name => '...',           // 概念名
+    :desc => '...',           // 概念描述
+    :is_learned => true,      // 是否已学 true or false
+    :is_unlocked => true,
+    :practicing_count => 12,  // 练习次数（正确+错误）
+  },
+  ...
+]
 ```

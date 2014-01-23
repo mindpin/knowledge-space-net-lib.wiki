@@ -275,7 +275,7 @@ response
 <h2 id="concept_list">概念列表</h2>
 ```
 url
-  /knowledge_nets/:knowledge_net_id/concepts
+  /api/knowledge_nets/:knowledge_net_id/concepts
 method
   get
 params
@@ -299,7 +299,7 @@ response
 
 ```
 url
-  /knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/concepts
+  /api/knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/concepts
 method
   get
 response
@@ -320,7 +320,7 @@ response
 
 ```
 url
-  /concepts/:id/learned_node_random_questions
+  /api/concepts/:id/learned_node_random_questions
 method
   get
 params

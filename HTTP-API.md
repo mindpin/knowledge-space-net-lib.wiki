@@ -14,6 +14,7 @@
 - [练习成功](#test_success)
 - [概念列表](#concept_list)
 - [某个Node下概念列表](#node_concept_list)
+- [和某个概念相关的已学知识节点的随机问题列表](#concept_learned_node_random_questions)
 
 <h2 id="user_login">用户登录(登陆成功时返回的信息包括用户姓名头像信息)</h2>
 ```
@@ -309,6 +310,35 @@ response
       :is_learned => true,      // 是否已学 true or false
       :is_unlocked => true,
       :practicing_count => 12,  // 练习次数（正确+错误）
+    },
+    ...
+  ]
+
+```
+
+<h2 id="concept_learned_node_random_questions">和某个概念相关的已学知识节点的随机问题列表</h2>
+
+```
+url
+  /concepts/:id/learned_node_random_questions
+method
+  get
+params
+  count # 返回问题的数量
+response
+  [
+    {
+      :node_id => "node-31",
+      :id      => question.id,
+      :kind    => question.kind,
+      :content => question.make_content,
+      :choices => [
+        "",
+        "",
+        "",
+        ""
+      ],
+      :answer => question.answer
     },
     ...
   ]

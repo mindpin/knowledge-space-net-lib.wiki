@@ -13,7 +13,7 @@
 - [随机获得一个节点下的13个练习题](#random_questions)
 - [练习成功](#test_success)
 - [概念列表](#concept_list)
-
+- [某个Node下概念列表](#node_concept_list)
 
 <h2 id="user_login">用户登录(登陆成功时返回的信息包括用户姓名头像信息)</h2>
 ```
@@ -292,4 +292,25 @@ response
   },
   ...
 ]
+```
+
+<h2 id="node_concept_list"></h2>
+
+```
+url
+  /knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/concepts
+method
+  get
+response
+  [
+    {
+      :name => '...',           // 概念名
+      :desc => '...',           // 概念描述
+      :is_learned => true,      // 是否已学 true or false
+      :is_unlocked => true,
+      :practicing_count => 12,  // 练习次数（正确+错误）
+    },
+    ...
+  ]
+
 ```

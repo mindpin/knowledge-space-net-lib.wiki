@@ -279,8 +279,8 @@ url
 method
   get
 params
-  is_learned # true || false
-  is_unlocked # true || false
+  is_learned # true || false(可选参数)
+  is_unlocked # true || false(可选参数)
 response
 
 [

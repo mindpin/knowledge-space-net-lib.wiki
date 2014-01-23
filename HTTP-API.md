@@ -286,6 +286,7 @@ response
 
 [
   {
+    :id   => id,
     :name => '...',           // 概念名
     :desc => '...',           // 概念描述
     :is_learned => true,      // 是否已学 true or false
@@ -308,6 +309,7 @@ method
 response
   [
     {
+      :id   => id,
       :name => '...',           // 概念名
       :desc => '...',           // 概念描述
       :is_learned => true,      // 是否已学 true or false
@@ -329,6 +331,7 @@ method
 response
   [
     {
+      :id   => id,
       :name => '...',           // 概念名
       :desc => '...',           // 概念描述
       :is_learned => true,      // 是否已学 true or false

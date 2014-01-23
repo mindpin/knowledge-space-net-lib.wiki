@@ -319,6 +319,28 @@ response
 
 ```
 
+<h2 id="node_concept_list">某个Node下概念列表</h2>
+
+```
+url
+  /api/knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/concepts
+method
+  get
+response
+  [
+    {
+      :name => '...',           // 概念名
+      :desc => '...',           // 概念描述
+      :is_learned => true,      // 是否已学 true or false
+      :is_unlocked => true,
+      :practicing_count => 12,  // 练习次数（正确+错误）
+    },
+    ...
+  ]
+
+```
+
+
 <h2 id="concept_learned_node_random_questions">和某个概念相关的已学知识节点的随机问题列表</h2>
 
 ```

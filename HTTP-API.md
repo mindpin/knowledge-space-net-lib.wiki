@@ -13,6 +13,7 @@
 - [随机获得一个节点下的13个练习题](#random_questions)
 - [练习成功](#test_success)
 - [概念列表](#concept_list)
+- [某个Set下概念列表](#set_concept_list)
 - [某个Node下概念列表](#node_concept_list)
 - [和某个概念相关的已学知识节点的随机问题列表](#concept_learned_node_random_questions)
 
@@ -295,11 +296,13 @@ response
 ]
 ```
 
-<h2 id="node_concept_list">某个Node下概念列表</h2>
+
+
+<h2 id="set_concept_list">某个Set下概念列表</h2>
 
 ```
 url
-  /api/knowledge_nets/:knowledge_net_id/knowledge_nodes/:id/concepts
+  /api/knowledge_nets/:knowledge_net_id/knowledge_sets/:id/concepts
 method
   get
 response

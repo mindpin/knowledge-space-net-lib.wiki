@@ -11,6 +11,7 @@
 - [知识单元下的节点列表](#set_nodes)
 - [随机获得一个节点下的一个练习题](#random_question)
 - [随机获得一个节点下的13个练习题](#random_questions)
+- [做一次某个练习题](#question_do_post_result)
 - [练习成功](#test_success)
 - [概念列表](#concept_list)
 - [某个Set下概念列表](#set_concept_list)
@@ -243,6 +244,20 @@ response
     },
     ...
   ]
+```
+
+
+
+<h2 id="question_do_post_result">做一次某个练习题</h2>
+```
+url
+  /api/questions/:id/do_answer
+method
+  POST
+params
+  answer # true | false
+response
+  200
 ```
 
 <h2 id="test_success">练习成功</h2>

@@ -5,7 +5,7 @@
 
    1. migration的生成脚本需要一个java类的文件模板(或者硬编码一个java类的模板字符串到脚本里)
    2. 根据当前时间(由日期/小时/分钟/秒拼装)生成migration编号和migration类名(如 2014/02/10/ 14:50:24 => `{编号: 20140210145024, 类名: M20140210145024}`)
-   3. 根据模板在一个指定的包里(如`db.migrations`)生成最终的migration java文件
+   3. 运行脚本后根据模板在一个指定的包里(如`db.migrations`)生成最终的migration java文件(如: M20140210145024.java)
 
 3. 读取到 app中所有的 migrate java 类, 有两种思路:
 

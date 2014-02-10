@@ -1,10 +1,10 @@
 流程描述
 ======
--1. 声明一个接口 IMigration，接口有一个 update 方法
--2. 每一个 migrate 声明成一个 java 类(M20140210xxxxxXxxXxxx.java
+1. 声明一个接口 IMigration，接口有一个 update 方法
+2. 每一个 migrate 声明成一个 java 类(M20140210xxxxxXxxXxxx.java
 )并实现 IMigration 接口(需要一个脚本生成 java 文件，包括类名和表示 migration 的编号的类变量)
--3. 读取到 app中所有的 migrate java 类
--4. 数据库中存在一个表(migrations)记录了已经运行过的 migrate 的编号，需要把所有的 migrate 和数据库中已经运行过的作比较，筛选出还没有运行过的 migrate ,并把筛选出来的 migrate 按照编号先后排序，并依此运行，运行成功的 migrate 把编号记录到 migrations 表中
+3. 读取到 app中所有的 migrate java 类
+4. 数据库中存在一个表(migrations)记录了已经运行过的 migrate 的编号，需要把所有的 migrate 和数据库中已经运行过的作比较，筛选出还没有运行过的 migrate ,并把筛选出来的 migrate 按照编号先后排序，并依此运行，运行成功的 migrate 把编号记录到 migrations 表中
 
 流程图
 =====

@@ -3,7 +3,9 @@
 1. 声明一个接口 IMigration，接口有一个 update 方法
 2. 每一个 migrate 声明成一个 java 类(M20140210xxxxxXxxXxxx.java)并实现 IMigration 接口(需要一个脚本生成 java 文件，包括类名和表示 migration 的编号的类变量)
 
-   migration的生成脚本需要一个java类的文件模板(或者硬编码一个java类的模板字符串到脚本里)，根据当前时间(由日期/小时/分钟/秒拼装)生成migration编号(如 2014/02/10/ 14:50:24 => `{编号: 20140210145024, 类名: M20140210145024}`)，并根据模板生成最终的migration java文件
+   1. migration的生成脚本需要一个java类的文件模板(或者硬编码一个java类的模板字符串到脚本里)
+   2. 根据当前时间(由日期/小时/分钟/秒拼装)生成migration编号(如 2014/02/10/ 14:50:24 => `{编号: 20140210145024, 类名: M20140210145024}`)
+   3. 根据模板在一个指定的包里(如`db.migrations`)生成最终的migration java文件
 3. 读取到 app中所有的 migrate java 类
 4. 数据库中存在一个表(migrations)记录了已经运行过的 migrate 的编号，需要把所有的 migrate 和数据库中已经运行过的作比较，筛选出还没有运行过的 migrate ,并把筛选出来的 migrate 按照编号先后排序，并依此运行，运行成功的 migrate 把编号记录到 migrations 表中
 

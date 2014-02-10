@@ -9,7 +9,7 @@
 3. 读取到 app中所有的 migrate java 类, 有两种思路:
 
    1. migration生成脚本维护一个migration列表文件，每次生成新的migration时在该文件末尾追加新生成的migration类名，并在代码中利用`((IMigration) Class.forName("db.migrations.M20140210145024").newInstance()).update();`的方式来一一获得对应的migration类实例并执行
-   2. 利用反射获取某一package下得所有类
+   2. 利用反射获取某一package下得所有类, 比较简便的方法是利用google guava库里的ClassPath来获取，缺点是guava库本身体积较大，而且看源代码获取类名的过程中io操作比较频繁
 4. 数据库中存在一个表(migrations)记录了已经运行过的 migrate 的编号，需要把所有的 migrate 和数据库中已经运行过的作比较，筛选出还没有运行过的 migrate ,并把筛选出来的 migrate 按照编号先后排序，并依此运行，运行成功的 migrate 把编号记录到 migrations 表中
 
 流程图

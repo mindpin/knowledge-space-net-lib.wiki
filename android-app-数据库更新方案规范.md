@@ -9,3 +9,10 @@
 流程图
 =====
 ![流程图](http://esharedev.oss-cn-hangzhou.aliyuncs.com/file/android%20%E5%AE%A2%E6%88%B7%E7%AB%AF%E6%95%B0%E6%8D%AE%E5%BA%93%E8%BF%81%E7%A7%BB%E6%B5%81%E7%A8%8B.png)
+
+需要进一步考虑的问题
+=================
+1. 读取所有 migrations 的方式有两种
+  - migration 统一声明到配置文件，通过读取这个配置文件来读取到所有 migration
+  - migration 类名声明 java annotation，通过反射的 annotation 相关API，读取到所有的 migration
+2. migration 出错时，如何进行错误处理

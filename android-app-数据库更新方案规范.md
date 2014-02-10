@@ -1,1 +1,11 @@
+流程描述
+======
+-1. 声明一个接口 IMigration，接口有一个 update 方法
+-2. 每一个 migrate 声明成一个 java 类(M20140210xxxxxXxxXxxx.java
+)并实现 IMigration 接口(需要一个脚本生成 java 文件，包括类名和表示 migration 的编号的类变量)
+-3. 读取到 app中所有的 migrate java 类
+-4. 数据库中存在一个表(migrations)记录了已经运行过的 migrate 的编号，需要把所有的 migrate 和数据库中已经运行过的作比较，筛选出还没有运行过的 migrate ,并把筛选出来的 migrate 按照编号先后排序，并依此运行，运行成功的 migrate 把编号记录到 migrations 表中
+
+流程图
+=====
 ![流程图](http://esharedev.oss-cn-hangzhou.aliyuncs.com/file/android%20%E5%AE%A2%E6%88%B7%E7%AB%AF%E6%95%B0%E6%8D%AE%E5%BA%93%E8%BF%81%E7%A7%BB%E6%B5%81%E7%A8%8B.png)

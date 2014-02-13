@@ -1,0 +1,3 @@
+- demo 服务端以 ruby 语言实现，基于 rails 或 sinatra
+- demo 服务端实现通过 XMPP 协议与客户端进行的通信
+- demo 服务端要能够在 linux / mac 系统下简单的配置安装和启动

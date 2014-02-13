@@ -1,6 +1,6 @@
 ### 为什么选择 Old Reader
 
-选择 Old Reader 作为 MINDPIN 新闻聚合工具的原因可见于这个知乎问题：[国内类似于 InoReader / The Old Reader 的 RSS 新闻源订阅和聚合工具有哪些？](http://www.zhihu.com/question/22725433)
+选择 Old Reader 作为 MINDPIN 新闻聚合工具的原因可见于这个知乎问题：[国内类似于 InoReader / The Old Reader 的 RSS 新闻聚合工具有哪些？](http://www.zhihu.com/question/22725433)
 
 这个问题里列出了 MINDPIN 选取新闻聚合工具的主要评判标准，为何 Old Reader 能够胜出，并且作为开放式问题，有靠谱的答案时，我们可以停止使用 Old Reader 转而使用更好的新闻聚合工具。
 

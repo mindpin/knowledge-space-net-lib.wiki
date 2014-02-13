@@ -2,7 +2,9 @@
 
 选择 Old Reader 作为 MINDPIN 新闻聚合工具的原因可见于这个知乎问题：[国内类似于 InoReader / The Old Reader 的 RSS 新闻聚合工具有哪些？](http://www.zhihu.com/question/22725433)
 
-这个问题里列出了 MINDPIN 选取新闻聚合工具的主要评判标准，为何 Old Reader 能够胜出，并且作为开放式问题，有靠谱的答案时，我们可以停止使用 Old Reader 转而使用更好的新闻聚合工具。
+这个问题里列出了 MINDPIN 选取新闻聚合工具的主要评判标准，为何 Old Reader 能够胜出，InoReader 的缺憾等。并且作为开放式问题，有靠谱的答案时，我们可以停止使用 Old Reader 转而使用更好的新闻聚合工具。
+
+作为一个最终验证机制，新闻聚合工具生成的 RSS，必须能够通过 [Feed Validator](http://feedvalidator.org/check.cgi) 的验证，不然很难保证大家可以利用不同的 RSS 阅读器订阅。
 
 ### 安卓手机客户端
 

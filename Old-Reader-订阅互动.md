@@ -10,8 +10,9 @@
 
 已经确认，安卓版 [谷歌阅读器 gReader Pro 3.6.0](http://www.coolapk.com/apk/com.noinnion.android.greader.readerpro/download/?dl=1) 支持 Old Reader 同步
 
+请登录 https://theoldreader.com 进行互动，wudi 的 Old Reader 账号是 pimgeek
+
+
 ### wudi 的 RSS 新闻聚合输出地址
 
 * http://theoldreader.com/profile/pimgeek.rss
-
-请登录 https://theoldreader.com 进行互动，wudi 的 Old Reader 账号是 pimgeek

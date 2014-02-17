@@ -21,7 +21,10 @@
 
 * ejabberdctl start 启动该服务
 * ejabberdctl stop 停止服务
-* ejabberdctl register root localhost password 注册一个新用户, root 替换成你想注册的用户名， password替换成相应的密码
+* ejabberdctl register root localhost password 注册一个新用户, root 替换注册的用户名， password 替换成相应的密码
 * ejabberd.cfg (mac 下的目录 /usr/local/etc/ejabberd/ejabberd.cfg) 需要到该文件下设置一个超级用户, 找到有 acl, admin 字眼的地方，加入相关的用户名
 
-启动成功后访问 [ejabbered 管理界面](http://localhost:5280)
+启动成功后访问 [ejabbered 管理界面](http://localhost:5280/admin)
+
+
+这是 [ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ejabberd-xmpp-server-on-ubuntu) 下的安装，可以参考 

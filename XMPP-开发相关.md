@@ -34,6 +34,11 @@
 目前我已经完成一小部分基础性的功能，具体代码 [gitcafe 下载地址](https://gitcafe.com/arlyxiao/myim)
 
 
+### Android 开发
+* 先下载 [asmack](http://www.igniterealtime.org/downloads/index.jsp) , 引入其中的 jar 包
+* [asmack API 文档](http://www.igniterealtime.org/builds/smack/docs/latest/documentation/)
+
+
 ### 如何测试, 结合已经实现好的 android 客户端
 1. 用 ejabberdctl register 注册至少两个用户
 1. mac 下安装 adium/pidgin, 由于Mac下使用 adium 较为简单，所以我直接 adium,  pidgin 应该也是类似，安装这个的主要目的在于，用一个账号登录桌面客户端软件，另一个账号则用于 android 客户端，两个账号互发消息进行测试

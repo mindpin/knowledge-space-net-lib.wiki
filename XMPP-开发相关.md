@@ -19,7 +19,9 @@
 到安装目录下进入 sbin 目录，mac 下的路径是 /usr/local/Cellar/ejabberd/2.1.13/sbin
 
 
-* ejabberdctl start 即可启动该服务
+* ejabberdctl start 启动该服务
 * ejabberdctl stop 停止服务
+* ejabberdctl register root localhost password 注册一个新用户, root 替换成你想注册的用户名， password替换成相应的密码
+* ejabberd.cfg (mac 下的目录 /usr/local/etc/ejabberd/ejabberd.cfg) 需要到该文件下设置一个超级用户, 找到有 acl, admin 字眼的地方，加入相关的用户名
 
 启动成功后访问 [ejabbered 管理界面](http://localhost:5280)

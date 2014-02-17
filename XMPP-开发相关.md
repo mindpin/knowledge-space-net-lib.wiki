@@ -35,6 +35,9 @@
 
 
 ### Android 开发
+目前采用 asmack 来进行相关的 XMPP 管理操作
+
+
 * 先下载 [asmack](http://www.igniterealtime.org/downloads/index.jsp) , 引入其中的 jar 包
 * [asmack API 文档](http://www.igniterealtime.org/builds/smack/docs/latest/documentation/)
 

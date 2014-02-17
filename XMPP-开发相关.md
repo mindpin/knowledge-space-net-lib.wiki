@@ -28,3 +28,7 @@
 
 
 这是 [ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ejabberd-xmpp-server-on-ubuntu) 下的安装，可以参考 
+
+
+###  客户端
+目前我已经完成一小部分基础性的功能，具体代码 [gitcafe 下载地址](https://gitcafe.com/arlyxiao/myim)

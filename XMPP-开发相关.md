@@ -6,6 +6,9 @@
 一开始试用的是 openfire, 但由于在电脑上配置时出了一些问题，考虑到时间有限情况，没有继续解决，进而转向 ejabberd .
 
 
+* 其它的 [更多服务器软件](http://xmpp.org/xmpp-software/servers/)
+
+
 **ejabberd 安装**
 
 

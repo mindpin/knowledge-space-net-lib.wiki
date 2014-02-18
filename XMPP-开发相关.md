@@ -64,7 +64,7 @@
 
 
 ### 使用
-1. 访问 [ejabbered 管理界面](http://localhost:5280/admin)
+1. 访问 [ejabbered 管理界面](http://localhost:5280/admin) , 如果是用IP形式来访问，用户名要用 username@localhost 形式
 1. 注册两个账号，一个超级管理员，一个普通用户，目的是用于互发信息，同时超级管理员可以管理  web 界面
 1. 使用 mac 下 adium  登录测试是否能连接上本地配置好的服务器
 1. 下载 android 代码，修改 host 信息

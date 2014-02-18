@@ -57,3 +57,7 @@
 * ejabbered 目前还是采用命令行方式添加用户，还没实践跟数据库的结合，比如把用户存到 mysql
 * web/rails 客户端还没有做
 * android 客户端只是很基础的一些小功能，很多细节尚未完成
+
+### Kaid 补充信息
+
+[ejabberd - Installation and Operation Guide - 数据库相关](http://www.process-one.net/docs/ejabberd/guide_en.html#database)

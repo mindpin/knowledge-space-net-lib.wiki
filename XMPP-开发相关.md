@@ -82,4 +82,6 @@
 
 ***
 
-### Web
+### Web 客户端
+* [采用 Ruby 方案](https://github.com/adhearsion/blather)
+* [Strophe.js](http://strophe.im/strophejs/), Demo: [Candy-Chat](http://candy-chat.github.io/candy/)

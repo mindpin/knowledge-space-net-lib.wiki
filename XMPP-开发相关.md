@@ -48,7 +48,7 @@
 * [plugins 下载界面](http://www.igniterealtime.org/projects/openfire/plugins.jsp) 下载  Monitoring Service
 * 把该 jar 包复制到 openfire 安装目录， 在 mac 下的目录是 /usr/local/openfire/plugins
 * 或者在 [openfire WEB管理界面](http://localhost:9090/) 的 插件页面找到 Monitoring Service 下载安装
-* 在 [openfire WEB管理界面](http://localhost:9090/) 找到 服务器 -> 档案管理界面 -> 设置档案 启用保存聊天记录选项, [参考设置界面](http://img3.picbed.org/uploads/2014/02/shared-roster-openfire.png)
+* 在 [openfire WEB管理界面](http://localhost:9090/) 找到 服务器 -> 档案管理界面 -> 设置档案 启用保存聊天记录选项, [参考设置界面](http://www.geekpics.net/images/2014/02/21/cjYq5H.png)
 
 
 

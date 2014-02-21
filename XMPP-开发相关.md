@@ -75,6 +75,7 @@
 ### Android 客户端测试
 1. 使用 openfire/ejabberd WEB管理界面 或者 ejabberd 命令行 注册几个账号，目的是用于互发信息
 1. 访问 [ejabbered 管理界面](http://localhost:5280/admin) , 如果是用IP形式来访问，用户名要用 username@localhost 形式
+1. 目前个人使用 root@localhost, arch@localhost, arly@localhost 三个用户名进行测试
 1. 使用 mac 下 adium  登录测试是否能连接上本地配置好的服务器
 1. 下载 android 代码，修改 host 信息
 

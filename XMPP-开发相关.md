@@ -6,6 +6,8 @@
 
 ***
 
+### ejabberd how-to
+
 **ejabberd 安装**
 * Mac 下直接使用 brew install ejabberd，默认安装到 usr/local/Cellar/ejabberd/ 目录
 * linux/windows 还未具体实践

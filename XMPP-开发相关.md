@@ -25,13 +25,12 @@
 * ejabberdctl stop 停止服务
 * ejabberdctl register root localhost password 注册一个新用户, root 替换注册的用户名， password 替换成相应的密码
 * ejabberd.cfg (mac 下的目录 /usr/local/etc/ejabberd/ejabberd.cfg) 需要到该文件下设置一个超级用户, 找到有 acl, admin 字眼的地方，加入相关的用户名
-
-启动成功后访问 [ejabbered 管理界面](http://localhost:5280/admin)
+* 启动成功后访问 [ejabbered 管理界面](http://localhost:5280/admin)
 
 
 **支持查看在线用户**
 * [ejabbered 管理界面](http://localhost:5280/admin) 找到 Shared Roster Groups 添加一个组, etc: 组名为 friends
-* 设置界面可查看 ![shared roster groups 设置](http://tuchuang.org/)
+* 参考 ![shared roster groups 设置](http://img5.tuchuang.org/uploads/2014/02/shared-roster-ejabberd.png)
 
 ***
 

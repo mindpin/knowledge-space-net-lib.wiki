@@ -39,9 +39,12 @@
 * [下载 openfire](http://www.igniterealtime.org/projects/openfire/) 安装包
 * 安装过程中会有一些步骤包括 数据库连接信息，服务器设置 等
 * 安装完后访问 [openfire WEB管理界面](http://localhost:9090/)
-* 支持保存聊天记录到数据库, 有几种做法:
-1. ss
-1. 33
+
+**支持保存聊天记录到数据库**
+* [plugins 下载界面](http://www.igniterealtime.org/projects/openfire/plugins.jsp) 下载  Monitoring Service
+* 把该 jar 包复制到 openfire 安装目录， 在 mac 下的目录是 /usr/local/openfire/plugins
+* 或者在 [openfire WEB管理界面](http://localhost:9090/) 的 插件页面找到 Monitoring Service 下载安装
+* 在 [openfire WEB管理界面](http://localhost:9090/) 找到 服务器 -> 档案管理界面 -> 设置档案 启用保存聊天记录选项
 
 ***
 

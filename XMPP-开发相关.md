@@ -4,14 +4,16 @@
 * 其它的 [更多服务器软件](http://xmpp.org/xmpp-software/servers/)
 
 
+***
+
 **ejabberd 安装**
 * Mac 下直接使用 brew install ejabberd，默认安装到 usr/local/Cellar/ejabberd/ 目录
 * linux/windows 还未具体实践
+* [ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ejabberd-xmpp-server-on-ubuntu) 下的安装，可以参考 
+
 
 
 **ejabberd 相关命令**
-
-
 到安装目录下进入 sbin 目录，mac 下的路径是 /usr/local/Cellar/ejabberd/2.1.13/sbin
 
 
@@ -23,18 +25,15 @@
 启动成功后访问 [ejabbered 管理界面](http://localhost:5280/admin)
 
 
-这是 [ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ejabberd-xmpp-server-on-ubuntu) 下的安装，可以参考 
 
 
-###  客户端
-目前我已经完成一小部分基础性的功能，具体代码 [gitcafe 下载地址](https://gitcafe.com/arlyxiao/myim)
+***
 
 
-### Android 开发
-目前采用 asmack 来进行相关的 XMPP 管理操作
-
-
-* 先下载 [asmack](http://www.igniterealtime.org/downloads/index.jsp) , 引入其中的 jar 包
+###  Android 客户端
+* 具体代码 [gitcafe 下载地址](https://gitcafe.com/arlyxiao/myim)
+* 采用 asmack 来进行相关的 XMPP 管理操作
+* 下载 [asmack](http://www.igniterealtime.org/downloads/index.jsp) , 引入其中的 jar 包
 * [asmack API 文档](http://www.igniterealtime.org/builds/smack/docs/latest/documentation/)
 
 

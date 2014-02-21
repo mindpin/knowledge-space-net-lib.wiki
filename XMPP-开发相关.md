@@ -8,7 +8,8 @@
 **ejabberd 安装**
 
 
-* Mac 直接下载安装包时有些配置上问题没有解决，采用 brew install ejabberd 直接安装则是正常可以使用，默认安装到 usr/local/Cellar/ejabberd/ 目录
+* Mac 
+brew install ejabberd 直接安装则是正常可以使用，默认安装到 usr/local/Cellar/ejabberd/ 目录
 * linux/windows 尚未有时间实践具体的安装，需要查看相关文档，再尝试
 
 

@@ -46,6 +46,13 @@
 * 或者在 [openfire WEB管理界面](http://localhost:9090/) 的 插件页面找到 Monitoring Service 下载安装
 * 在 [openfire WEB管理界面](http://localhost:9090/) 找到 服务器 -> 档案管理界面 -> 设置档案 启用保存聊天记录选项
 
+
+**支持查看在线用户**
+* 在 [openfire WEB管理界面](http://localhost:9090/) 找到 用户/组 -> 组 -> 新建组 , 比如新建一个 friends 的组， 
+* 把需要显示在线状态的用户都放到 friends 组
+
+
+
 ***
 
 

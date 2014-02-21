@@ -11,15 +11,14 @@
 * linux/windows 还未具体实践
 * [ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ejabberd-xmpp-server-on-ubuntu) 下的安装，可以参考 
 
-**ejabberd 数据库**
 
-[ejabberd - Installation and Operation Guide - 数据库相关](http://www.process-one.net/docs/ejabberd/guide_en.html#database)
+
+**ejabberd 数据库**
+* [ejabberd - Installation and Operation Guide - 数据库相关](http://www.process-one.net/docs/ejabberd/guide_en.html#database)
 
 
 **ejabberd 相关命令**
-到安装目录下进入 sbin 目录，mac 下的路径是 /usr/local/Cellar/ejabberd/2.1.13/sbin
-
-
+* 到安装目录下进入 sbin 目录，mac 下的路径是 /usr/local/Cellar/ejabberd/2.1.13/sbin
 * ejabberdctl start 启动该服务
 * ejabberdctl stop 停止服务
 * ejabberdctl register root localhost password 注册一个新用户, root 替换注册的用户名， password 替换成相应的密码

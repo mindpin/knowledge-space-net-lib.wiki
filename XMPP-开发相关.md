@@ -39,7 +39,9 @@
 * [下载 openfire](http://www.igniterealtime.org/projects/openfire/) 安装包
 * 安装过程中会有一些步骤包括 数据库连接信息，服务器设置 等
 * 安装完后访问 [openfire WEB管理界面](http://localhost:9090/)
-* 支持保存聊天记录到数据库，
+* 支持保存聊天记录到数据库, 有几种做法:
+1. ss
+1. 33
 
 ***
 

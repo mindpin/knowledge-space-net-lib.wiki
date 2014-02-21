@@ -55,7 +55,7 @@
 **支持查看在线用户**
 * 在 [openfire WEB管理界面](http://localhost:9090/) 找到 用户/组 -> 组 -> 新建组 , [参考设置界面](http://img5.picbed.org/uploads/2014/02/user-group-openfire.png)
 * 把需要显示在线状态的用户都放到 friends 组
-* 暂时的结论: 使用 asmack API 包查询在线用户只能是同一组才能被查看到
+* **暂时的结论: 使用 asmack API 包查询在线用户只能是同一组才能被查看到**
 
 
 ***

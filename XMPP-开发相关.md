@@ -30,7 +30,8 @@
 
 **支持查看在线用户**
 * [ejabbered 管理界面](http://localhost:5280/admin) 找到 Shared Roster Groups 添加一个组, etc: 组名为 friends
-* 参考 ![shared roster groups 设置](http://img5.tuchuang.org/uploads/2014/02/shared-roster-ejabberd.png)
+* 参考 [设置界面](http://img5.tuchuang.org/uploads/2014/02/shared-roster-ejabberd.png)
+* openfire 设置类似，参考下文
 
 ***
 

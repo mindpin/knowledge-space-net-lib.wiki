@@ -29,6 +29,10 @@
 启动成功后访问 [ejabbered 管理界面](http://localhost:5280/admin)
 
 
+**支持查看在线用户**
+* [ejabbered 管理界面](http://localhost:5280/admin) 找到 Shared Roster Groups 添加一个组, etc: 组名为 friends
+* 设置界面可查看 ![shared roster groups 设置](http://tuchuang.org/)
+
 ***
 
 
@@ -50,7 +54,7 @@
 **支持查看在线用户**
 * 在 [openfire WEB管理界面](http://localhost:9090/) 找到 用户/组 -> 组 -> 新建组 , 比如新建一个 friends 的组， 
 * 把需要显示在线状态的用户都放到 friends 组
-
+* 暂时的结论: 使用 asmack API 包查询在线用户只能是同一组才能被查看到
 
 
 ***

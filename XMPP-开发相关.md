@@ -11,6 +11,9 @@
 * linux/windows 还未具体实践
 * [ubuntu](https://www.digitalocean.com/community/articles/how-to-install-ejabberd-xmpp-server-on-ubuntu) 下的安装，可以参考 
 
+**ejabberd 数据库**
+
+[ejabberd - Installation and Operation Guide - 数据库相关](http://www.process-one.net/docs/ejabberd/guide_en.html#database)
 
 
 **ejabberd 相关命令**
@@ -39,20 +42,9 @@
 
 ### 如何测试, 结合已经实现好的 android 客户端
 1. 用 ejabberdctl register 注册至少两个用户
-1. mac 下安装 adium/pidgin, 由于Mac下使用 adium 较为简单，所以我直接 adium,  pidgin 应该也是类似，安装这个的主要目的在于，用一个账号登录桌面客户端软件，另一个账号则用于 android 客户端，两个账号互发消息进行测试
-1. android 上的 "连接服务器" 按钮，可以在 web 管理界面看到状态是连接状态
-1. "断开服务器" 在WEB管理界面会看到状态已经不在线
-1. "输入内容" 发送，桌面客户端会收到相应的消息，桌面客户端也能发送消息到 android 客户端
+1. mac 下安装 adium/pidgin, 由于Mac下推荐使用 adium 较为简单，安装这个的主要目的在于，用一个账号登录桌面客户端软件，另一个账号则用于 android 客户端，两个账号互发消息进行测试
 
 
-### 还没完成的
-* ejabbered 目前还是采用命令行方式添加用户，还没实践跟数据库的结合，比如把用户存到 mysql
-* web/rails 客户端还没有做
-* android 客户端只是很基础的一些小功能，很多细节尚未完成
-
-### Kaid 补充信息
-
-[ejabberd - Installation and Operation Guide - 数据库相关](http://www.process-one.net/docs/ejabberd/guide_en.html#database)
 
 
 ### 使用

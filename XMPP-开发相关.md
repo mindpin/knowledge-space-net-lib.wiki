@@ -48,12 +48,12 @@
 * [plugins 下载界面](http://www.igniterealtime.org/projects/openfire/plugins.jsp) 下载  Monitoring Service
 * 把该 jar 包复制到 openfire 安装目录， 在 mac 下的目录是 /usr/local/openfire/plugins
 * 或者在 [openfire WEB管理界面](http://localhost:9090/) 的 插件页面找到 Monitoring Service 下载安装
-* 在 [openfire WEB管理界面](http://localhost:9090/) 找到 服务器 -> 档案管理界面 -> 设置档案 启用保存聊天记录选项
-* [参考设置界面](http://img5.tuchuang.org/uploads/2014/02/shared-roster-ejabberd.png)
+* 在 [openfire WEB管理界面](http://localhost:9090/) 找到 服务器 -> 档案管理界面 -> 设置档案 启用保存聊天记录选项, [参考设置界面](http://img3.picbed.org/uploads/2014/02/shared-roster-openfire.png)
+
 
 
 **支持查看在线用户**
-* 在 [openfire WEB管理界面](http://localhost:9090/) 找到 用户/组 -> 组 -> 新建组 , 比如新建一个 friends 的组， 
+* 在 [openfire WEB管理界面](http://localhost:9090/) 找到 用户/组 -> 组 -> 新建组 , [参考设置界面](http://img5.picbed.org/uploads/2014/02/user-group-openfire.png)
 * 把需要显示在线状态的用户都放到 friends 组
 * 暂时的结论: 使用 asmack API 包查询在线用户只能是同一组才能被查看到
 

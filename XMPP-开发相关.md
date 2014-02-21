@@ -49,6 +49,7 @@
 * 把该 jar 包复制到 openfire 安装目录， 在 mac 下的目录是 /usr/local/openfire/plugins
 * 或者在 [openfire WEB管理界面](http://localhost:9090/) 的 插件页面找到 Monitoring Service 下载安装
 * 在 [openfire WEB管理界面](http://localhost:9090/) 找到 服务器 -> 档案管理界面 -> 设置档案 启用保存聊天记录选项
+* [参考设置界面](http://img5.tuchuang.org/uploads/2014/02/shared-roster-ejabberd.png)
 
 
 **支持查看在线用户**

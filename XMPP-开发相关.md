@@ -68,15 +68,18 @@
 * [asmack API 文档](http://www.igniterealtime.org/builds/smack/docs/latest/documentation/)
 
 
-### 如何测试, 结合已经实现好的 android 客户端
-1. 用 ejabberdctl register 注册至少两个用户
-1. mac 下安装 adium/pidgin, 由于Mac下推荐使用 adium 较为简单，安装这个的主要目的在于，用一个账号登录桌面客户端软件，另一个账号则用于 android 客户端，两个账号互发消息进行测试
+***
 
 
 
-
-### 使用
+### Android 客户端测试
+1. 使用 openfire/ejabberd WEB管理界面 或者 ejabberd 命令行 注册几个账号，目的是用于互发信息
 1. 访问 [ejabbered 管理界面](http://localhost:5280/admin) , 如果是用IP形式来访问，用户名要用 username@localhost 形式
-1. 注册两个账号，一个超级管理员，一个普通用户，目的是用于互发信息，同时超级管理员可以管理  web 界面
 1. 使用 mac 下 adium  登录测试是否能连接上本地配置好的服务器
 1. 下载 android 代码，修改 host 信息
+
+
+
+***
+
+### Web

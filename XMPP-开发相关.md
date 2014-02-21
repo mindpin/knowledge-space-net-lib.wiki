@@ -1,16 +1,12 @@
 ### 服务器端
 * 目前采用  [ejabberd](http://www.ejabberd.im/) , 该软件基于 erlang
 * 其它可采用的目前比较流行的还有 [openfire](http://www.igniterealtime.org/projects/openfire/) (基于 java), 
-
 * 其它的 [更多服务器软件](http://xmpp.org/xmpp-software/servers/)
 
 
 **ejabberd 安装**
-
-
-* Mac 
-brew install ejabberd 直接安装则是正常可以使用，默认安装到 usr/local/Cellar/ejabberd/ 目录
-* linux/windows 尚未有时间实践具体的安装，需要查看相关文档，再尝试
+* Mac 下直接使用 brew install ejabberd，默认安装到 usr/local/Cellar/ejabberd/ 目录
+* linux/windows 还未具体实践
 
 
 **ejabberd 相关命令**

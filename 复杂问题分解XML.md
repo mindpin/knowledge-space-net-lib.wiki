@@ -62,12 +62,9 @@
 
 ## schema(初步完成，调整细节中..)
 ```xml
-<?xml version="1.0"?>
 <xs:schema 
   xmlns:xs="http://www.w3.org/2001/XMLSchema"
   targetNamespace="http://www.mindpin.com/goal"
-  xmlns="http://www.mindpin.com"
-  attributeFormDefault="unqualified"
   elementFormDefault="qualified">
 
   <xs:element name="root" type="roottype" />
@@ -79,11 +76,10 @@
   </xs:complexType>
 
   <xs:complexType name="goaltype">
-    <xs:attribute name="id" type="xs:string" use="required" />
-    <xs:attribute name="prev_id" type="xs:string" />
-    <xs:attribute name="next_id" type="xs:string" />
-
     <xs:sequence>
+      <xs:element name="id" type="xs:string"/>
+      <xs:element name="prev_id" minOccurs="0" type="xs:string"/>
+      <xs:element name="next_id" minOccurs="0" type="xs:string"/>
       <xs:element name="name" type="xs:string"/>
       <xs:element name="desc" type="xs:string"/>
       <xs:element name="subs" minOccurs="0" type="substype"/>

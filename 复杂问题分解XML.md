@@ -40,3 +40,48 @@
   </goal>
 </root>
 ```
+
+## schema(初步完成，调整细节中..)
+```
+<?xml version="1.0"?>
+<xs:schema 
+  xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  targetNamespace="http://www.mindpin.com/goal"
+  xmlns="http://www.mindpin.com"
+  attributeFormDefault="unqualified"
+  elementFormDefault="qualified">
+
+  <xs:element name="root" type="roottype" />
+
+  <xs:complexType name="roottype">
+    <xs:sequence>
+      <xs:element name="goal" minOccurs="0" maxOccurs="unbounded" type="goaltype"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="goaltype">
+    <xs:attribute name="id" type="xs:string" use="required" />
+    <xs:attribute name="prev_id" type="xs:string" />
+    <xs:attribute name="next_id" type="xs:string" />
+
+    <xs:sequence>
+      <xs:element name="name" type="xs:string"/>
+      <xs:element name="desc" type="xs:string"/>
+      <xs:element name="subs" minOccurs="0" type="substype"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="substype">
+    <xs:sequence>
+      <xs:element name="sub" maxOccurs="unbounded" type="subtype"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="subtype">
+    <xs:sequence>
+      <xs:element name="goal" minOccurs="0" maxOccurs="unbounded" type="goaltype"/>
+    </xs:sequence>
+  </xs:complexType>
+
+</xs:schema>
+```

@@ -6,7 +6,7 @@
 <root
   xmlns="http://www.mindpin.com/goal"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://www.mindpin.com goal.xsd"
+  xsi:schemaLocation="http://www.mindpin.com/goal goal.xsd"
 >
   <goal>
     <id>1</id>

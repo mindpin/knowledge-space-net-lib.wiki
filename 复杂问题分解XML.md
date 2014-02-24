@@ -42,7 +42,7 @@
 ```
 
 ## schema(初步完成，调整细节中..)
-```
+```xml
 <?xml version="1.0"?>
 <xs:schema 
   xmlns:xs="http://www.w3.org/2001/XMLSchema"

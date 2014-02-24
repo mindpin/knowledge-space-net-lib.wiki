@@ -2,39 +2,58 @@
 ![](http://esharedev.oss-cn-hangzhou.aliyuncs.com/file/%E5%A4%8D%E6%9D%82%E9%97%AE%E9%A2%98%E5%88%86%E8%A7%A3XML.png)
 
 ## 对应的xml 结构如下
-```
-<root>
-  <goal id="1" next_id="2">
+```xml
+<root
+  xmlns="http://www.mindpin.com/goal"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.mindpin.com goal.xsd"
+>
+  <goal>
+    <id>1</id>
+    <next_id>2</next_id>
     <name>xxx</name>
     <desc>xxx</desc>
     <subs>
       <sub>
-        <goal id="4" next_id="5">
+        <goal>
+          <id>4</id>
+          <next_id>5</next_id>
           <name>xxx</name>
           <desc>xxx</desc>
         </goal>
-        <goal id="5" prev_id="4">
+        <goal>
+          <id>5</id>
+          <prev_id>4</prev_id>
           <name>xxx</name>
           <desc>xxx</desc>
         </goal>
       </sub>
       <sub>
-        <goal id="6" next_id="7">
+        <goal>
+          <id>6</id>
+          <next_id>7</next_id>
           <name>xxx</name>
           <desc>xxx</desc>
         </goal>
-        <goal id="7" prev_id="6">
+        <goal>
+          <id>7</id>
+          <prev_id>6</prev_id>
           <name>xxx</name>
           <desc>xxx</desc>
         </goal>
       </sub>
     </subs>
   </goal>
-  <goal id="2" prev_id="1" next_id="3">
+  <goal>
+    <id>2</id>
+    <prev_id>1</prev_id>
+    <next_id>3</next_id>
     <name>xxx</name>
     <desc>xxx</desc>
   </goal>
-  <goal id="3" prev_id="2">
+  <goal>
+    <id>3</id>
+    <prev_id>2</prev_id>
     <name>xxx</name>
     <desc>xxx</desc>
   </goal>

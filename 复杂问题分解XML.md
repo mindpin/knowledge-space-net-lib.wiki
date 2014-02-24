@@ -1,4 +1,7 @@
-xml 结构如下
+## 要描述的复杂问题如下图
+![](http://esharedev.oss-cn-hangzhou.aliyuncs.com/file/%E5%A4%8D%E6%9D%82%E9%97%AE%E9%A2%98%E5%88%86%E8%A7%A3XML.png)
+
+## 对应的xml 结构如下
 ```
 <root>
   <go id="1" next_id="2">

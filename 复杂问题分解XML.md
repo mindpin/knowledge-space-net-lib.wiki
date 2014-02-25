@@ -122,3 +122,86 @@
 
 </xs:schema>
 ```
+
+## json 格式如下
+```json
+{
+  id : 0,
+  name : "xxx",
+  desc : "xxx",
+  solutions : [
+    [
+      {
+        id : 1,
+        next_id : 2,
+        name : "xxx",
+        desc : "xxx"
+      },
+      {
+        id : 2,
+        prev_id : 1,
+        next_id : 3,
+        name : "xxx",
+        desc : "xxx"
+      },
+      {
+        id : 3,
+        prev_id : 2,
+        name : "xxx",
+        desc : "xxx"
+      }
+    ],
+    [
+      {
+        id : 4,
+        next_id : 5,
+        name : "xxx",
+        desc : "xxx",
+        solutions : [
+          [
+            {
+              id : 7,
+              next_id : 8,
+              name : "xxx",
+              desc : "xxx"
+            },
+            {
+              id : 8,
+              prev_id : 7,
+              name : "xxx",
+              desc : "xxx"
+            }
+          ],
+          [
+            {
+              id : 9,
+              next_id : 10,
+              name : "xxx",
+              desc : "xxx"
+            },
+            {
+              id : 10,
+              prev_id : 9,
+              name : "xxx",
+              desc : "xxx"
+            }
+          ]
+        ]
+      },
+      {
+        id : 5,
+        prev_id : 4,
+        next_id : 6,
+        name : "xxx",
+        desc : "xxx"
+      },
+      {
+        id : 6,
+        prev_id : 5,
+        name : "xxx",
+        desc : "xxx"
+      }
+    ]
+  ]
+}
+```

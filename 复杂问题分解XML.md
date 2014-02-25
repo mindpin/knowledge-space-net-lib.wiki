@@ -95,13 +95,7 @@
   targetNamespace="http://www.mindpin.com/goal"
   elementFormDefault="qualified">
 
-  <xs:element name="root" type="roottype" />
-
-  <xs:complexType name="roottype">
-    <xs:sequence>
-      <xs:element name="goal" minOccurs="0" maxOccurs="unbounded" type="goaltype"/>
-    </xs:sequence>
-  </xs:complexType>
+  <xs:element name="goal" type="goaltype"/>
 
   <xs:complexType name="goaltype">
     <xs:sequence>
@@ -110,17 +104,17 @@
       <xs:element name="next_id" minOccurs="0" type="xs:string"/>
       <xs:element name="name" type="xs:string"/>
       <xs:element name="desc" type="xs:string"/>
-      <xs:element name="subs" minOccurs="0" type="substype"/>
+      <xs:element name="solutions" minOccurs="0" type="solutionstype"/>
     </xs:sequence>
   </xs:complexType>
 
-  <xs:complexType name="substype">
+  <xs:complexType name="solutionstype">
     <xs:sequence>
-      <xs:element name="sub" maxOccurs="unbounded" type="subtype"/>
+      <xs:element name="solution" maxOccurs="unbounded" type="solutiontype"/>
     </xs:sequence>
   </xs:complexType>
 
-  <xs:complexType name="subtype">
+  <xs:complexType name="solutiontype">
     <xs:sequence>
       <xs:element name="goal" minOccurs="0" maxOccurs="unbounded" type="goaltype"/>
     </xs:sequence>

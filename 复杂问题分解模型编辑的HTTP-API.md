@@ -35,7 +35,7 @@ response:
 移除指定的solution
 ```
 request:
-  action: add_solution
+  action: remove_solution
   params: {
     solution_id: 要删除的 Solution ID
   }
@@ -50,7 +50,7 @@ response:
 在指定的 solution 增加一个 goal
 ```
 request:
-  action: add_solution
+  action: add_goal
   params: {
     solution_id: Solution ID
     goal: {
@@ -80,7 +80,7 @@ response:
 在指定的 solution 移除一个 goal
 ```
 request:
-  action: add_solution
+  action: remove_goal
   params: {
     goal_id: Goal ID
   }

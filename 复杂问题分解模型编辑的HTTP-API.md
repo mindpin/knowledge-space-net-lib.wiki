@@ -53,7 +53,6 @@ response:
 #### action：增加 goal
 在指定的 solution 增加一个 goal
 ```
-request:
 url: APIURL
 method: PUT
 params:

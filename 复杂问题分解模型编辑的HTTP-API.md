@@ -30,7 +30,7 @@ params:
   }
 
 response:
-  solution_id
+  {solution_id: Solution ID}
 ```
 
 ---------------
@@ -45,7 +45,7 @@ request:
   }
 
 response:
-  status: 'ok'
+  {status: 'ok'}
 ```
 
 ---------------

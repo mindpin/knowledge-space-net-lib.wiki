@@ -12,6 +12,8 @@
   params: JSON 字符串，包含了操作的一些参数
 ```
 
+**所有的操作都走同一个 APIURL**
+
 在服务端实现该HTTP API之前，需要先实现：[[goal 的数据库存储方法]]
 
 ---------------
@@ -19,7 +21,9 @@
 #### action: 增加 solution
 在指定的 goal 上增加一个 solution
 ```
-request:
+url: APIURL
+method: PUT
+params:
   action: add_solution
   params: {
     goal_id: goal ID

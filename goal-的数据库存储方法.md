@@ -5,6 +5,9 @@ class Goal
   
   @prev
   @next
+
+  BEGIN = '::BEGIN'
+  END = '::END'
 end
 
 class Solution

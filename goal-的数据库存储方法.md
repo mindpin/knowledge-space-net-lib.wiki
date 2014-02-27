@@ -60,7 +60,7 @@ solution.destroy
 goal.to_json 
 
 # 增加一个 子 solution(内容可以完全为空)
-goal.solutions.create()
+goal.create_solution()
 
 # 删除一个 goal(删除后，要把自己的 prev 和 next 链接起来)
 goal.destroy

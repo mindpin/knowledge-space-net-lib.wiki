@@ -50,7 +50,7 @@ solution.goal
 # 获取 solution 的 子 goals
 solution.goals
 
-# 移除一个 solution
+# 删除一个 solution
 solution.destroy
 ```
 
@@ -64,6 +64,7 @@ goal.create_solution()
 
 # 删除一个 goal(删除后，要把自己的 prev 和 next 链接起来)
 goal.destroy
+
 
 # 增加一个 子 goal
 

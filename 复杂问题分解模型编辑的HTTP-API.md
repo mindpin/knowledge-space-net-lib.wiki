@@ -14,6 +14,8 @@
 
 在服务端实现该HTTP API之前，需要先实现：[[goal 的数据库存储方法]]
 
+---------------
+
 #### action: 增加 solution
 在指定的 goal 上增加一个 solution
 ```
@@ -26,6 +28,8 @@ request:
 response:
   solution_id
 ```
+
+---------------
 
 #### action: 移除 solution
 移除指定的solution
@@ -40,7 +44,9 @@ response:
   status: 'ok'
 ```
 
-### action：增加 goal
+---------------
+
+#### action：增加 goal
 在指定的 solution 增加一个 goal
 ```
 request:
@@ -68,7 +74,9 @@ response:
 
 所有添加和移除操作后，都需要处理相关节点的 prev 和 next 关系。
 
-### action：移除 goal
+---------------
+
+#### action：移除 goal
 在指定的 solution 移除一个 goal
 ```
 request:

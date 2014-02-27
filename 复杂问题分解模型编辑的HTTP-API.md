@@ -62,7 +62,7 @@ params:
     goal: {
       name: 'XXXXX' # Goal 的名称
       direction: before 或 after
-      pos: Goal ID 或 ::BEGIN 或 ::END
+      target: Goal ID 或 ::BEGIN 或 ::END
     }
   }
 
@@ -70,7 +70,7 @@ response:
   {goal_id: Goal ID}
 ```
 
-**direction 和 pos 说明：**<br/>
+**direction 和 target 说明：**<br/>
 - before ::BEGIN 无效
 - before ::END 在终点处添加新 goal.
 - before goal_id 在指定的 goal 之前添加新 goal.

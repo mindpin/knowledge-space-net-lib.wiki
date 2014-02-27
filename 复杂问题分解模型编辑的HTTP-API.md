@@ -54,6 +54,9 @@ response:
 在指定的 solution 增加一个 goal
 ```
 request:
+url: APIURL
+method: PUT
+params:
   action: add_goal
   params: {
     solution_id: Solution ID
@@ -65,7 +68,7 @@ request:
   }
 
 response:
-  goal_id
+  {goal_id: Goal ID}
 ```
 
 **direction 和 pos 说明：**<br/>
@@ -83,14 +86,16 @@ response:
 #### action：移除 goal
 在指定的 solution 移除一个 goal
 ```
-request:
+url: APIURL
+method: PUT
+params:
   action: remove_goal
   params: {
     goal_id: Goal ID
   }
 
 response:
-  status: 'ok'
+  {status: 'ok'}
 ```
 
 所有添加和移除操作后，都需要处理相关节点的 prev 和 next 关系。

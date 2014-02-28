@@ -57,7 +57,7 @@ solution.destroy
 ### 一些较复杂的方法
 ```
 # 获取 goal 的 json
-goal.to_json 
+goal.json 
 
 # 增加一个 子 solution(内容可以完全为空)
 goal.create_solution()

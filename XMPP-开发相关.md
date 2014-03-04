@@ -80,9 +80,13 @@
 
 1. [下载 jar 包](http://pan.baidu.com/s/1c0d4apM)，[导入界面](http://img1.picbed.org/uploads/2014/03/import_openfire_bug_jar.png)
 
-1. 运行环境配置 Eclipse -> Run -> Run Configurations , [main 配置](http://img1.tuchuang.org/uploads/2014/03/run-configuration-main.png) , [classpath 配置](http://img3.picbed.org/uploads/2014/03/run-configuration-classpath.png) , [arguments 配置](http://img4.picbed.org/uploads/2014/03/run-configuration-arguments.png), Main class：org.jivesoftware.openfire.starter.ServerStarter , VM arguments: -DopenfireHome="${workspace_loc:openfire}/target/openfire" <br />
+1. 运行环境配置 Eclipse -> Run -> Run Configurations , [main 配置](http://img1.tuchuang.org/uploads/2014/03/run-configuration-main.png) , [classpath 配置](http://img3.picbed.org/uploads/2014/03/run-configuration-classpath.png) , [arguments 配置](http://img4.picbed.org/uploads/2014/03/run-configuration-arguments.png), Main class：org.jivesoftware.openfire.starter.ServerStarter , VM arguments: -DopenfireHome="${workspace_loc:openfire}/target/openfire"
 
 1. hazelcast 插件会导致一些错误，可以在工程目录  src -> plugins 下将其删除， 同时在 eclipse -> Project -> properties -> Libraries 的引用去掉
+
+1. 运行后，如果能正常进行，会生成 target, work 两个目录, 在工程目录 target -> openfire -> conf 下，找到 openfire.xml 文件，可以设置指定的数据库，表等，具体参考 [Custom Database Integration Guide](http://www.igniterealtime.org/builds/openfire/docs/latest/documentation/db-integration-guide.html) , 工程目录 src -> conf 目录下也有个 openfire.xml 但是目录测试后，不管怎么修改均没有什么效果
+
+
 
 
 

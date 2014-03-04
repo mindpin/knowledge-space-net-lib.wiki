@@ -96,7 +96,7 @@
 
 1. authenticate 后面执行到的相关流程, 找到 org.jivesoftware.openfire.auth -> AuthFactory 176 行,  org.jivesoftware.openfire.net -> SASLAuthentication 288行
 
-1. 暂时的结论跟问题: **authenticate 接口只是用来增加用户名密码一层判断， 运行完该方法，还是会把用户名密码发送到openfire服务器进行较验，所以无法通过修改该接口使得web数据库做为唯一验证接口**
+1. 暂时的结论跟问题: **authenticate(String username, String password) 方法只是校验用户名和密码是否正确的，通过校验后，openfire 还是回去自己的用户数据库或者其它地方，可能是某种cache来查找 username 的数据条目，所以单纯改这个方法是行不通的，理论上还需要从 openfire 的源码中找到查询用户数据库的相关代码进行修改, 这个需要时间进一步尝试**
 
 
 ***

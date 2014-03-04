@@ -78,15 +78,21 @@
 
 1. 为了在配置工程路径时可以更为简单一点，将解压后的源码目录重命名为 openfire
 
-1. [下载 jar 包](http://pan.baidu.com/s/1c0d4apM)，[导入界面](http://img1.picbed.org/uploads/2014/03/import_openfire_bug_jar.png)
+1. [下载 jar 包](http://pan.baidu.com/s/1ntv28C5)，[导入界面](http://img1.picbed.org/uploads/2014/03/import_openfire_bug_jar.png)
 
 1. 运行环境配置 Eclipse -> Run -> Run Configurations , [main 配置](http://img1.tuchuang.org/uploads/2014/03/run-configuration-main.png) , [classpath 配置](http://img3.picbed.org/uploads/2014/03/run-configuration-classpath.png) , [arguments 配置](http://img4.picbed.org/uploads/2014/03/run-configuration-arguments.png), Main class：org.jivesoftware.openfire.starter.ServerStarter , VM arguments: -DopenfireHome="${workspace_loc:openfire}/target/openfire"
 
 1. hazelcast 插件会导致一些错误，可以在工程目录  src -> plugins 下将其删除， 同时在 eclipse -> Project -> properties -> Libraries 的引用去掉
 
-1. 运行后，如果能正常进行，会生成 target, work 两个目录, 在工程目录 target -> openfire -> conf 下，找到 openfire.xml 文件，可以设置指定的数据库，表等，具体参考 [Custom Database Integration Guide](http://www.igniterealtime.org/builds/openfire/docs/latest/documentation/db-integration-guide.html) , 工程目录 src -> conf 目录下也有个 openfire.xml 但是目录测试后，不管怎么修改均没有什么效果
+1. 运行后，如果能正常进行，会生成 target, work 两个目录, 在工程目录 target -> openfire -> conf 下，找到 openfire.xml 文件，可以设置指定的数据库，表等，具体参考 [Custom Database Integration Guide](http://www.igniterealtime.org/builds/openfire/docs/latest/documentation/db-integration-guide.html) , 工程目录 src -> conf 目录下也有个 openfire.xml 目录，但是测试后，不管怎么修改均没有什么效果
 
+1. 找到工程目录 src -> java -> org -> jivesoftware -> openfire -> auth -> DefaultAuthProvider.java 文件， authenticate(String username, String password) 方法是该系统提供的一个修改用户名，密码的接口, MyAuthProvider [示例下载](http://pan.baidu.com/s/1pJ9BCxH)
 
+1. openfire web 管理界面找到 Server -> Server Manager -> System Properties 找到  provider.auth.className 属性修改成 MyAuthProvider, 或者在表 ofProperty 将该属性改成相应的值
+
+1. 根据 [Eclipse 打包](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftasks-33.htm) 将 MyAuthProvider 生成jar (myauth.jar)包，放到 /usr/local/openfire/lib (mac 下的 openfire 安装包路径)
+
+1. 可以使用 sudo killall java 删除掉用 eclipse 运行生成的进程，重新启动 openfire 安装包相关的服务，可以测试到 myauth.jar 有生效
 
 
 

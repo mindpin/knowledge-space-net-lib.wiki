@@ -62,9 +62,23 @@
 
 
 
-**web用户整合方案**
-* 折中方案，将web用户表同时复制一份到 openfire 数据库，具体操作过程如下:
+### openfire web 用户整合方案
+
+
+**方案一: 这是个折中方案，只能将 web 用户表同时复制一份到 openfire 数据库**
+
+1. 安装 User Service 插件，[查看该插件介绍](http://www.igniterealtime.org/projects/openfire/plugins/userservice/readme.html) , 安装的目的是通过 rails web 可以发送 http 请求到 openfire server 进行用户注册，登录，密码修改等, 以此来跟 openfire 数据库用户表保持同步.
+
+1. [下载 web rails 客户端](https://gitcafe.com/arlyxiao/justforim) , 这算是一个 demo 用例，主要提供的功能有向 openfire 服务器添加新用户，删除用户，修改密码
+
+
+**方案二: 可以只使用 web 数据库做为唯一验证接口 (尚未完成)**
+
+1. [下载 openfire 源码](http://www.igniterealtime.org/downloads/source.jsp) , 开发环境的配置需要一些步骤.
+
 1. 
+
+
 
 
 

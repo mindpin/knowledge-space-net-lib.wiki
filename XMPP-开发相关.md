@@ -74,11 +74,19 @@
 
 **方案二: 可以只使用 web 数据库做为唯一验证接口 (尚未完成)**
 
-1. [下载 openfire 源码](http://www.igniterealtime.org/downloads/source.jsp) , 开发环境的配置需要一些步骤.
+1. [下载 openfire 源码](http://www.igniterealtime.org/downloads/source.jsp) , Eclipse 开发环境的配置需要一些步骤.
+
+1. 为了在配置工程路径时可以更为简单一点，将解压后的源码目录重命名为 openfire
+
+1. [下载 jar 包](http://pan.baidu.com/s/1c0d4apM)，[导入界面](http://img1.picbed.org/uploads/2014/03/import_openfire_bug_jar.png)
+
+1. 运行环境配置 Run -> Run Configurations , [main 配置](http://img1.tuchuang.org/uploads/2014/03/run-configuration-main.png) , [classpath 配置](http://img3.picbed.org/uploads/2014/03/run-configuration-classpath.png) , [arguments 配置](http://img4.picbed.org/uploads/2014/03/run-configuration-arguments.png)
+
+<br />
+Main class：org.jivesoftware.openfire.starter.ServerStarter　<br />
+VM arguments: -DopenfireHome="${workspace_loc:openfire}/target/openfire" <br />
 
 1. 
-
-
 
 
 

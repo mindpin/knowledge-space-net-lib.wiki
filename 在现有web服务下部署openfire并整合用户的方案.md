@@ -7,9 +7,19 @@
 并且在web服务里注册新用户时，该新注册的用户也可以使用他的用户名和密码登录openfire。<br/>
 
 ### 实现步骤：
-1...
-2...
-3...
+1. 下载 openfire 安装包，按照 [openfire how-to](https://github.com/mindpin/knowledge-space-net-lib/wiki/XMPP-%E5%BC%80%E5%8F%91%E7%9B%B8%E5%85%B3) 安装 openfire，并完成相应的数据库，用户密码等的初始化设置.
+
+1. 通过 openfire web 管理界面，安装 User Service 插件，并在 管理界面 -> 服务器设置 启用 user service.
+
+1. 为了可以开发自己的 authenticate 方法，根据 [WEB整合 方案二部分](https://github.com/mindpin/knowledge-space-net-lib/wiki/XMPP-%E5%BC%80%E5%8F%91%E7%9B%B8%E5%85%B3) 搭建好相应的开发环境.
+
+1. [下载 MyAuthProvider](http://pan.baidu.com/s/1gd42uBL) , 通过 [Eclipse 导出 jar](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftasks-33.htm) , 在这里保存成 myauth.jar , 将该jar包复制到 /usr/local/openfire/lib 目录
+
+1. [url xml 文件](http://pan.baidu.com/s/1gdrBheV) , 将该文件放到 /usr/local/openfire/conf ， 主要是用于存放 web server 的登录URL
+
+1. 根据 [rails web demo](https://gitcafe.com/arlyxiao/justforim) 写批量导入脚本，将原有的WEB用户数据导入到 openfire　用户数据表
+
+
 
 （只用写目前研究成功的方案，不用再写失败的尝试了）
 

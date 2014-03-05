@@ -9,6 +9,8 @@
 ### 实现步骤：
 1. 下载 openfire 安装包，按照 [openfire how-to](https://github.com/mindpin/knowledge-space-net-lib/wiki/XMPP-%E5%BC%80%E5%8F%91%E7%9B%B8%E5%85%B3) 安装 openfire，并完成相应的数据库，用户密码等的初始化设置.
 
+1. 安装路径一般会在 /usr/local/openfire 目录下，请确保文件权限，目的是自己开发的jar包可以读取其它目录下面的文件内容. 
+
 1. 通过 openfire web 管理界面，安装 User Service 插件，并在 管理界面 -> 服务器设置 启用 user service.
 
 1. 为了可以开发自己的 authenticate 方法，根据 [WEB整合 方案二部分](https://github.com/mindpin/knowledge-space-net-lib/wiki/XMPP-%E5%BC%80%E5%8F%91%E7%9B%B8%E5%85%B3) 搭建好相应的开发环境.

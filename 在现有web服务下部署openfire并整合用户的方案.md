@@ -13,11 +13,17 @@
 
 1. 通过 openfire web 管理界面，安装 User Service 插件，并在 管理界面 -> 服务器设置 启用 user service.
 
+1. 通过 openfire web 管理界面，将 服务器 -> 系统属性 下面的  provider.auth.className  属性值修改成  org.jivesoftware.openfire.auth.MyAuthProvider 
+
+1. 接下来有两种做法，一种 (按步骤 6, 7, 8 进行) 是搭建好开发环境，修改 authenticate 方法，自己打包成jar, 另一种 (按 9 步骤) 是自己下载现成的 jar 包
+
 1. 为了可以开发自己的 authenticate 方法，根据 [WEB整合 方案二部分](https://github.com/mindpin/knowledge-space-net-lib/wiki/XMPP-%E5%BC%80%E5%8F%91%E7%9B%B8%E5%85%B3) 搭建好相应的开发环境.
 
-1. [下载 MyAuthProvider](http://pan.baidu.com/s/1gd42uBL) , 通过 [Eclipse 导出 jar](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftasks-33.htm) , 在这里保存成 myauth.jar , 将该jar包复制到 /usr/local/openfire/lib 目录
+1. [下载 MyAuthProvider](http://pan.baidu.com/s/1hqhzKt2) , 通过 [Eclipse 导出 jar](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftasks-33.htm) , 在这里保存成 myauth.jar , 将该jar包复制到 /usr/local/openfire/lib 目录
 
-1. [url xml 文件](http://pan.baidu.com/s/1gdrBheV) , 将该文件放到 /usr/local/openfire/conf ， 主要是用于存放 web server 的登录URL
+1. [url xml 文件](http://pan.baidu.com/s/1hq3ewLI) , 将该文件放到 /usr/local/openfire/conf ， 主要是用于存放 web server 的登录URL
+
+1. 直接下载 [MyAuthProvider.jar](http://pan.baidu.com/s/1pJCtB6b) 放到 /usr/local/openfire/lib 下面， 同时下载 [url xml 文件](http://pan.baidu.com/s/1hq3ewLI) , 将该文件放到 /usr/local/openfire/conf 
 
 1. 取得 openfire web管理界面 服务器设置 -> user service 上面的 sercret key 值， 参考 [user service 文档](http://www.igniterealtime.org/projects/openfire/plugins/userservice/readme.html) , 结合 [rails web demo](https://gitcafe.com/arlyxiao/justforim) 写批量导入脚本，将原有的WEB用户数据导入到 openfire　用户数据表
 

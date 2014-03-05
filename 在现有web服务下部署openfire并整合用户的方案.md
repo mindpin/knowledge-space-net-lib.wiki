@@ -19,7 +19,7 @@
 
 1. 为了可以开发自己的 authenticate 方法，根据 [WEB整合 方案二部分](https://github.com/mindpin/knowledge-space-net-lib/wiki/XMPP-%E5%BC%80%E5%8F%91%E7%9B%B8%E5%85%B3) 搭建好相应的开发环境.
 
-1. [下载 MyAuthProvider](http://pan.baidu.com/s/1hqhzKt2) , 通过 [Eclipse 导出 jar](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftasks-33.htm) , 在这里保存成 myauth.jar , 将该jar包复制到 /usr/local/openfire/lib 目录
+1. [下载 MyAuthProvider](http://pan.baidu.com/s/1c0oZxTm) , 通过 [Eclipse 导出 jar](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftasks-33.htm) , 在这里保存成 myauth.jar , 将该jar包复制到 /usr/local/openfire/lib 目录
 
 1. [url xml 文件](http://pan.baidu.com/s/1hq3ewLI) , 将该文件放到 /usr/local/openfire/conf ， 主要是用于存放 web server 的登录URL
 

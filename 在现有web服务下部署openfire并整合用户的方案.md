@@ -23,7 +23,13 @@
 
 1. [url xml 文件](http://pan.baidu.com/s/1hq3ewLI) , 将该文件放到 /usr/local/openfire/conf ， 主要是用于存放 web server 的登录URL
 
-1. 直接下载 [MyAuthProvider.jar](http://pan.baidu.com/s/1pJCtB6b) 放到 /usr/local/openfire/lib 下面， 同时下载 [url xml 文件](http://pan.baidu.com/s/1hq3ewLI) , 将该文件放到 /usr/local/openfire/conf 
+1. 直接下载 [MyAuthProvider.jar](http://pan.baidu.com/s/1pJCtB6b) 放到 /usr/local/openfire/lib 下面， 同时下载 [url xml 文件](http://pan.baidu.com/s/1hq3ewLI) , 将该文件放到 /usr/local/openfire/conf .
+
+1. 关于 web-server-url.xml 文件, 有几个需要说明的: <br /><br />
+**文件名不可更改**
+**参数只有三个**
+**id 值用于存放登录URL链接**
+****
 
 1. 取得 openfire web管理界面 服务器设置 -> user service 上面的 sercret key 值， 参考 [user service 文档](http://www.igniterealtime.org/projects/openfire/plugins/userservice/readme.html) , 结合 [rails web demo](https://gitcafe.com/arlyxiao/justforim) 写批量导入脚本，将原有的WEB用户数据导入到 openfire　用户数据表
 

@@ -40,7 +40,7 @@
 
 
 **openfire 安装, 服务器设置**
-* [下载 openfire](http://www.igniterealtime.org/projects/openfire/) 安装包
+* [下载 openfire](http://www.igniterealtime.org/projects/openfire/) 安装包， 目前用的版本是 3.9.1
 * 安装过程中会有一些步骤包括 数据库连接信息，服务器设置 等
 * 安装完后访问 [openfire WEB管理界面](http://localhost:9090/)
 * Mac 下需要在 系统偏好设置下面可以找到 openfire 的设置

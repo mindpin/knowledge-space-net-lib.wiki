@@ -19,11 +19,11 @@
 
 1. 为了可以开发自己的 authenticate 方法，根据 [WEB整合 方案二部分](https://github.com/mindpin/knowledge-space-net-lib/wiki/XMPP-%E5%BC%80%E5%8F%91%E7%9B%B8%E5%85%B3) 搭建好相应的开发环境.
 
-1. [下载 MyAuthProvider](http://pan.baidu.com/s/1c0oZxTm) , 通过 [Eclipse 导出 jar](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftasks-33.htm) , 在这里保存成 myauth.jar , 将该jar包复制到 /usr/local/openfire/lib 目录
+1. [下载 MyAuthProvider](http://pan.baidu.com/s/1y6YjO) , 通过 [Eclipse 导出 jar](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftasks-33.htm) , 在这里保存成 myauth.jar , 将该jar包复制到 /usr/local/openfire/lib 目录
 
 1. [url xml 文件](http://pan.baidu.com/s/1hq3ewLI) , 将该文件放到 /usr/local/openfire/conf ， 主要是用于存放 web server 的登录URL
 
-1. 直接下载 [MyAuthProvider.jar](http://pan.baidu.com/s/1pJCtB6b) 放到 /usr/local/openfire/lib 下面， 同时下载 [url xml 文件](http://pan.baidu.com/s/1hq3ewLI) , 将该文件放到 /usr/local/openfire/conf .
+1. 直接下载 [MyAuthProvider.jar](http://pan.baidu.com/s/1dDACkxV) 放到 /usr/local/openfire/lib 下面， 同时下载 [url xml 文件](http://pan.baidu.com/s/1hq3ewLI) , 将该文件放到 /usr/local/openfire/conf .
 
 1. 关于 web-server-url.xml 文件, 有几个需要说明的: <br /><br />
 **文件名不可更改** <br />
@@ -32,7 +32,7 @@
 **username: 登录表单的用户名 name 值** <br />
 **password: 登录表单的密码 name 值** <br />
 
-1. 取得 openfire web管理界面 服务器设置 -> user service 上面的 sercret key 值， 参考 [user service 文档](http://www.igniterealtime.org/projects/openfire/plugins/userservice/readme.html) , 结合 [rails web demo](https://gitcafe.com/arlyxiao/justforim) 写批量导入脚本，将原有的WEB用户数据导入到 openfire　用户数据表
+1. 取得 openfire web管理界面 服务器设置 -> user service 上面的 sercret key 值， 参考 [user service 文档](http://www.igniterealtime.org/projects/openfire/plugins/userservice/readme.html) , 目前不再需要结合 [rails web demo](https://gitcafe.com/arlyxiao/justforim) 写批量导入脚本，如果不存在的用户，会自动在 openfire 服务器注册
 
 
 

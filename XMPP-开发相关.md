@@ -78,7 +78,7 @@
 
 1. 为了在配置工程路径时可以更为简单一点，将解压后的源码目录重命名为 openfire
 
-1. [下载 jar 包](http://pan.baidu.com/s/1ntv28C5)，[导入界面](http://img1.picbed.org/uploads/2014/03/import_openfire_bug_jar.png)
+1. [下载 jar 包](http://pan.baidu.com/s/1dDACkxV)，[导入界面](http://img1.picbed.org/uploads/2014/03/import_openfire_bug_jar.png)
 
 1. 运行环境配置 Eclipse -> Run -> Run Configurations , [main 配置](http://img1.tuchuang.org/uploads/2014/03/run-configuration-main.png) , [classpath 配置](http://img3.picbed.org/uploads/2014/03/run-configuration-classpath.png) , [arguments 配置](http://img4.picbed.org/uploads/2014/03/run-configuration-arguments.png), Main class：org.jivesoftware.openfire.starter.ServerStarter , VM arguments: -DopenfireHome="${workspace_loc:openfire}/target/openfire"
 
@@ -90,9 +90,9 @@
 
 1. openfire web 管理界面找到 Server -> Server Manager -> System Properties 找到  provider.auth.className 属性修改成 MyAuthProvider, 或者在表 ofProperty 将该属性改成相应的值
 
-1. 根据 [Eclipse 打包](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftasks-33.htm) 将 MyAuthProvider 生成jar (myauth.jar)包，放到 /usr/local/openfire/lib (mac 下的 openfire 安装包路径) , 目录 myauth 的功能主要是向 web 服务器发送username, password 相关http 验证请求
+1. 根据 [Eclipse 打包](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftasks-33.htm) 将 MyAuthProvider 生成jar (MyAuthProvider.jar)包，放到 /usr/local/openfire/lib (mac 下的 openfire 安装包路径) , 目录 MyAuthProvider 的功能主要是向 web 服务器发送username, password 相关http 验证请求
 
-1. 可以使用 sudo killall java 删除掉用 eclipse 运行生成的进程，重新启动 openfire 安装包相关的服务，可以测试到 myauth.jar 有生效
+1. 可以使用 sudo killall java 删除掉用 eclipse 运行生成的进程，重新启动 openfire 安装包相关的服务，可以测试到 MyAuthProvider.jar 有生效
 
 1. authenticate 后面执行到的相关流程, 找到 org.jivesoftware.openfire.auth -> AuthFactory 176 行,  org.jivesoftware.openfire.net -> SASLAuthentication 288行
 

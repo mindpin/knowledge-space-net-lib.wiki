@@ -78,7 +78,7 @@
 
 1. 为了在配置工程路径时可以更为简单一点，将解压后的源码目录重命名为 openfire
 
-1. [下载 jar 包](http://pan.baidu.com/s/1dDACkxV)，[导入界面](http://img1.picbed.org/uploads/2014/03/import_openfire_bug_jar.png)
+1. [下载 jar 包](http://pan.baidu.com/s/1bnsztKF)，[导入界面](http://img1.picbed.org/uploads/2014/03/import_openfire_bug_jar.png)
 
 1. 运行环境配置 Eclipse -> Run -> Run Configurations , [main 配置](http://img1.tuchuang.org/uploads/2014/03/run-configuration-main.png) , [classpath 配置](http://img3.picbed.org/uploads/2014/03/run-configuration-classpath.png) , [arguments 配置](http://img4.picbed.org/uploads/2014/03/run-configuration-arguments.png), Main class：org.jivesoftware.openfire.starter.ServerStarter , VM arguments: -DopenfireHome="${workspace_loc:openfire}/target/openfire"
 
@@ -86,7 +86,7 @@
 
 1. 在运行前，先在工程目录下 build 下面运行 ant, 运行后，如果能正常进行，会生成 target, work 两个目录, 在工程目录 target -> openfire -> conf 下，找到 openfire.xml 文件，可以设置指定的数据库，表等，具体参考 [Custom Database Integration Guide](http://www.igniterealtime.org/builds/openfire/docs/latest/documentation/db-integration-guide.html) , 工程目录 src -> conf 目录下也有个 openfire.xml 目录，但是测试后，不管怎么修改均没有什么效果
 
-1. 找到工程目录 src -> java -> org.jivesoftware.openfire.auth -> DefaultAuthProvider.java 文件， authenticate(String username, String password) 方法是该系统提供的一个修改用户名，密码的接口, MyAuthProvider [示例下载](http://pan.baidu.com/s/1pJ9BCxH)
+1. 找到工程目录 src -> java -> org.jivesoftware.openfire.auth -> DefaultAuthProvider.java 文件， authenticate(String username, String password) 方法是该系统提供的一个修改用户名，密码的接口, MyAuthProvider [示例下载](http://pan.baidu.com/s/1y6YjO)
 
 1. openfire web 管理界面找到 Server -> Server Manager -> System Properties 找到  provider.auth.className 属性修改成 MyAuthProvider, 或者在表 ofProperty 将该属性改成相应的值
 

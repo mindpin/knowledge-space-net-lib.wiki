@@ -26,7 +26,6 @@ RuleSpec
 ```
 Exploration
   ::from_yaml(yaml_path) => 载入并解析yaml文件
-  ::states               => 当前Exploration下的所有State
   #init_state_name       => 起始State的名称
   #states                => 该Exploration下的所有State
 

@@ -18,11 +18,32 @@ Handler
   has_many RuleSpec
 
 RuleSpec
-  has_one Exploration as :dest
+  has_one State as :dest
 ```
 
 2 各个模型上的方法
-待完成
+
+```
+Exploration
+  ::from_yaml(yaml_path) => 载入并解析yaml文件
+  ::states               => 当前Exploration下的所有State
+  #init_state_name       => 起始State的名称
+  #states                => 该Exploration下的所有State
+
+State
+  #content => 该State关联的的Content
+  #widget  => 该State关联的Widget交互控件
+
+Widget
+  #handlers => 该Widget下的所有Handler答案提交处理器
+
+Handler
+  #rule_specs => 该Handler下的所有的RuleSpec规则
+
+RuleSpec
+  #definition => 该RuleSpec的参数设置
+  #dest       => 该RuleSpec导向的下一步State
+```
 
 
 3 详细编码

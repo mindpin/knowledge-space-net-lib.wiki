@@ -22,3 +22,11 @@ su.short_url # 短网址
 su.long_url # 长网址
 ```
 
+例如：
+```ruby
+su = ShortUrl.parse 'http://oppia.4ye.me/'
+su.short_url # -> http://s.4ye.me/8szyc5
+su.long_url # -> http://oppia.4ye.me/
+```
+传入的网址必须以 http:// 开头，否则不合法。传入的网址被当做一个字符串整体处理。
+```http://oppia.4ye.me/``` 和 ```http://oppia.4ye.me``` 被认为是不同的网址

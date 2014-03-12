@@ -45,3 +45,6 @@ su.long_url # -> 如果数据库找不到对应长网址，返回 nil
 ### web 服务
 提供一个能够访问的 web 界面，部署在 s.4ye.me。
 此 web 界面能够输入网址，调用 parse 方法，把返回的 long_url 和 short_url 显示出来。
+
+### 工程地址
+https://github.com/mindpin/short-url

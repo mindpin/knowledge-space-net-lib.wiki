@@ -82,7 +82,8 @@
 
 ## 基于问题多级分解思路的编程教学实现
 基于wudi在2013年提出的[[复杂问题多级分解和合并思路]]，构建的一种[[多级分解的教程呈现方式]]<br/>
-基于oppia的教学过程分解思路，可以与wudi的思路进行[[OPPIA与WUDI模型的映射关系实现]]，这种映射关系的处理需要以[[解析 oppia 的 yaml]]作为依赖。
+基于oppia的教学过程分解思路，可以与wudi的思路进行[[OPPIA与WUDI模型的映射关系实现]]，这种映射关系的处理需要以[[解析 oppia 的 yaml]]作为依赖。<br/>
+[mindpin版本oppia](https://github.com/kaid/mindpin_oppia)
 
 ## 知识分享
 [[old reader 订阅互动]]

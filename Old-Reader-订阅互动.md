@@ -8,7 +8,8 @@
 
 ### 安卓手机客户端
 
-已经确认，安卓版 [谷歌阅读器 gReader Pro 3.6.0](http://www.coolapk.com/apk/com.noinnion.android.greader.readerpro/download/?dl=1) 支持 Old Reader 同步
+* 已经确认，安卓版 [谷歌阅读器 gReader Pro 3.6.0](http://www.coolapk.com/apk/com.noinnion.android.greader.readerpro/download/?dl=1) 支持 Old Reader 同步
+* 如果希望使用轻量级的手机应用，请访问 [鲜果阅读器网页](http://xianguo.com/reader) 下载对应的客户端。
 
 请登录 https://theoldreader.com 进行互动，wudi 的 Old Reader 账号是 pimgeek
 

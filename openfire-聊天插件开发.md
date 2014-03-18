@@ -17,3 +17,5 @@
 1. 代码完成后，在源码的build目录下， 用命令行 ant plugin 生成 chatlogs.jar 包，会自动复制到 target->plugins 目录下.
 
 1. 执行 Eclipse -> run 编译
+
+1. [android 客户端](https://gitcafe.com/arlyxiao/myim) 查看

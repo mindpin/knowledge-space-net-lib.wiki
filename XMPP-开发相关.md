@@ -99,6 +99,12 @@
 1. 暂时的结论跟问题: **authenticate(String username, String password) 方法只是校验用户名和密码是否正确的，通过校验后，openfire 还是回去自己的用户数据库或者其它地方，可能是某种cache来查找 username 的数据条目，所以单纯改这个方法是行不通的，理论上还需要从 openfire 的源码中找到查询用户数据库的相关代码进行修改, 这个需要时间进一步尝试**
 
 
+### 插件开发相关
+1. [添加联系人](https://github.com/mindpin/knowledge-space-net-lib/wiki/%E6%B7%BB%E5%8A%A0%E8%81%94%E7%B3%BB%E4%BA%BA%E6%8F%92%E4%BB%B6-contactlist)
+
+[聊天记录](https://github.com/mindpin/knowledge-space-net-lib/wiki/openfire-%E8%81%8A%E5%A4%A9%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91)
+
+
 ***
 
 

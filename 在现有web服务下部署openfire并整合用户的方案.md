@@ -6,12 +6,10 @@
 部署一个openfire服务，该服务部署好之后，可以通过原来的web服务的已有用户名密码登录。<br/>
 并且在web服务里注册新用户时，该新注册的用户也可以使用他的用户名和密码登录openfire。<br/>
 
-### 实现步骤：
+### 整合WEB用户：
 1. 下载 openfire 安装包，按照 [openfire how-to](https://github.com/mindpin/knowledge-space-net-lib/wiki/XMPP-%E5%BC%80%E5%8F%91%E7%9B%B8%E5%85%B3) 安装 openfire，并完成相应的数据库，用户密码等的初始化设置.
 
 1. 安装路径一般会在 /usr/local/openfire 目录下，请确保文件权限，目的是自己开发的jar包可以读取其它目录下面的文件内容. 
-
-1. 通过 openfire web 管理界面，安装 User Service 插件，并在 管理界面 -> 服务器设置 启用 user service.
 
 1. 通过 openfire web 管理界面，将 服务器 -> 系统属性 下面的  provider.auth.className  属性值修改成  org.jivesoftware.openfire.auth.MyAuthProvider 
 
@@ -32,14 +30,12 @@
 **username: 登录表单的用户名 name 值** <br />
 **password: 登录表单的密码 name 值** <br />
 
-1. 取得 openfire web管理界面 服务器设置 -> user service 上面的 sercret key 值， 参考 [user service 文档](http://www.igniterealtime.org/projects/openfire/plugins/userservice/readme.html) , 目前不再需要结合 [rails web demo](https://gitcafe.com/arlyxiao/justforim) 写批量导入脚本，如果不存在的用户，会自动在 openfire 服务器注册
 
+### 相关插件安装
+1. [添加联系人](https://github.com/mindpin/knowledge-space-net-lib/wiki/%E6%B7%BB%E5%8A%A0%E8%81%94%E7%B3%BB%E4%BA%BA%E6%8F%92%E4%BB%B6-contactlist)
 
+1. [聊天记录](https://github.com/mindpin/knowledge-space-net-lib/wiki/openfire-%E8%81%8A%E5%A4%A9%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91)
 
-（只用写目前研究成功的方案，不用再写失败的尝试了）
-
-# 遗留问题
-用户名中带有 @ 符号时，有时候会被转义，有时候不会
 
 ### 其他要求：
 所有的请求地址信息配置文件化，不要硬编码在java里。<br/>

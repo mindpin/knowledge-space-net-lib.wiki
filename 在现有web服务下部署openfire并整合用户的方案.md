@@ -13,7 +13,7 @@
 
 1. 通过 openfire web 管理界面，将 服务器 -> 系统属性 下面的  provider.auth.className  属性值修改成  org.jivesoftware.openfire.auth.MyAuthProvider 
 
-1. 接下来有两种做法，一种 (按步骤 6, 7, 8 进行) 是搭建好开发环境，修改 authenticate 方法，自己打包成jar, 另一种 (按 9 步骤) 是自己下载现成的 jar 包
+1. 接下来有两种做法，一种 (按步骤 5, 6, 7进行) 是搭建好开发环境，修改 authenticate 方法，自己打包成jar, 另一种 (按 8 步骤) 是自己下载现成的 jar 包
 
 1. 为了可以开发自己的 authenticate 方法，根据 [WEB整合 方案二部分](https://github.com/mindpin/knowledge-space-net-lib/wiki/XMPP-%E5%BC%80%E5%8F%91%E7%9B%B8%E5%85%B3) 搭建好相应的开发环境.
 

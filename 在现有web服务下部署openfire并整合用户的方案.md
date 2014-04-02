@@ -19,9 +19,9 @@
 
 1. [下载 MyAuthProvider](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/MyAuthProvider.java) , 通过 [Eclipse 导出 jar](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftasks-33.htm) , 在这里保存成 myauth.jar , 将该jar包复制到 /usr/local/openfire/lib 目录
 
-1. [url xml 文件](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/web-server-url.xml) , 将该文件放到 /usr/local/openfire/conf ， 主要是用于存放 web server 的登录URL
+1. [url xml 文件](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/web-auth-server-conf.xml) , 将该文件放到 /usr/local/openfire/conf ， 主要是用于存放 web server 的登录URL
 
-1. 直接下载 [MyAuthProvider.jar](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/MyAuthProvider.jar) 放到 /usr/local/openfire/lib 下面， 同时下载 [url xml 文件](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/web-server-url.xml) , 将该文件放到 /usr/local/openfire/conf .
+1. 直接下载 [MyAuthProvider.jar](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/MyAuthProvider.jar) 放到 /usr/local/openfire/lib 下面， 同时下载 [url xml 文件](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/web-auth-server-conf.xml) , 将该文件放到 /usr/local/openfire/conf .
 
 1. 关于 web-auth-server-conf.xml 文件, 有几个需要说明的: <br /><br />
 **文件示例**<br />
@@ -45,7 +45,14 @@
 1. 源码插件开发: [添加联系人](https://github.com/mindpin/knowledge-space-net-lib/wiki/%E6%B7%BB%E5%8A%A0%E8%81%94%E7%B3%BB%E4%BA%BA%E6%8F%92%E4%BB%B6-contactlist), 或者  [直接下载联系人 jar 包](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/contactlist.jar)
 
 
-1. 源码插件开发: [聊天记录](https://github.com/mindpin/knowledge-space-net-lib/wiki/openfire-%E8%81%8A%E5%A4%A9%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91)，或者 [直接下载聊天记录 jar 包](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/chatlogs.jar)
+1. 源码插件开发: [聊天记录](https://github.com/mindpin/knowledge-space-net-lib/wiki/openfire-%E8%81%8A%E5%A4%A9%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91)，或者 [直接下载聊天记录 jar 包](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/chatlogs.jar), 需要特别注意的是该插件依赖于 [monitoring](http://www.igniterealtime.org/projects/openfire/plugins/monitoring.jar) 
+
+
+### Android 客户端：
+
+1. 更新 [gitcafe](https://gitcafe.com/arlyxiao/myim) 客户端代码
+
+1. 找到 Constants 文件，修改 host 地址
 
 
 ### 其他要求：

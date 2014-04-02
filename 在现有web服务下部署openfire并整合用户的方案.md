@@ -23,12 +23,22 @@
 
 1. 直接下载 [MyAuthProvider.jar](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/MyAuthProvider.jar) 放到 /usr/local/openfire/lib 下面， 同时下载 [url xml 文件](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/web-server-url.xml) , 将该文件放到 /usr/local/openfire/conf .
 
-1. 关于 web-server-url.xml 文件, 有几个需要说明的: <br /><br />
+1. 关于 web-auth-server-conf.xml 文件, 有几个需要说明的: <br /><br />
 **文件名不可更改** <br />
 **参数只有三个** <br />
-**id: 用于存放登录URL链接** <br />
-**username: 登录表单的用户名 name 值** <br />
-**password: 登录表单的密码 name 值** <br />
+**auth_url: 用于存放登录URL链接** <br />
+**login_param: 登录表单的用户名 name 值** <br />
+**password_param: 登录表单的密码 name 值** <br />
+
+文件示例 <br />
+`
+<?xml version="1.0"?>
+<config>
+   <auth_url>http://4ye-evaluation.mindpin.com/account/sign_in</auth_url>
+   <login_param>user[login]</login_param>
+   <password_param>user[password]</password_param>
+</config>
+`
 
 
 ### 相关插件安装

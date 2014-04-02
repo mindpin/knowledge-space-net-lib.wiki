@@ -24,13 +24,7 @@
 1. 直接下载 [MyAuthProvider.jar](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/MyAuthProvider.jar) 放到 /usr/local/openfire/lib 下面， 同时下载 [url xml 文件](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/web-server-url.xml) , 将该文件放到 /usr/local/openfire/conf .
 
 1. 关于 web-auth-server-conf.xml 文件, 有几个需要说明的: <br /><br />
-**文件名不可更改** <br />
-**参数只有三个** <br />
-**auth_url: 用于存放登录URL链接** <br />
-**login_param: 登录表单的用户名 name 值** <br />
-**password_param: 登录表单的密码 name 值** <br />
-
-文件示例 <br />
+**文件示例**<br />
 ```xml
 <?xml version="1.0"?>
 <config>
@@ -39,6 +33,13 @@
    <password_param>user[password]</password_param>
 </config>
 ```
+**文件名不可更改** <br />
+**参数只有三个** <br />
+**auth_url: 用于存放登录URL链接** <br />
+**login_param: 登录表单的用户名 name 值** <br />
+**password_param: 登录表单的密码 name 值** <br />
+
+
 
 ### 相关插件安装
 1. 源码插件开发: [添加联系人](https://github.com/mindpin/knowledge-space-net-lib/wiki/%E6%B7%BB%E5%8A%A0%E8%81%94%E7%B3%BB%E4%BA%BA%E6%8F%92%E4%BB%B6-contactlist), 或者  [直接下载联系人 jar 包](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/contactlist.jar)

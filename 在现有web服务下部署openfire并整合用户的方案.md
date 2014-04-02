@@ -31,15 +31,14 @@
 **password_param: 登录表单的密码 name 值** <br />
 
 文件示例 <br />
-`
+```xml
 <?xml version="1.0"?>
 <config>
    <auth_url>http://4ye-evaluation.mindpin.com/account/sign_in</auth_url>
    <login_param>user[login]</login_param>
    <password_param>user[password]</password_param>
 </config>
-`
-
+```
 
 ### 相关插件安装
 1. 源码插件开发: [添加联系人](https://github.com/mindpin/knowledge-space-net-lib/wiki/%E6%B7%BB%E5%8A%A0%E8%81%94%E7%B3%BB%E4%BA%BA%E6%8F%92%E4%BB%B6-contactlist), 或者  [直接下载联系人 jar 包](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/contactlist.jar)

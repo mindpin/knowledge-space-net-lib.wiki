@@ -32,9 +32,10 @@
 
 
 ### 相关插件安装
-1. [添加联系人](https://github.com/mindpin/knowledge-space-net-lib/wiki/%E6%B7%BB%E5%8A%A0%E8%81%94%E7%B3%BB%E4%BA%BA%E6%8F%92%E4%BB%B6-contactlist)
+1. 源码插件开发: [添加联系人](https://github.com/mindpin/knowledge-space-net-lib/wiki/%E6%B7%BB%E5%8A%A0%E8%81%94%E7%B3%BB%E4%BA%BA%E6%8F%92%E4%BB%B6-contactlist), 或者  [直接下载联系人 jar 包](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/contactlist.jar)
 
-1. [聊天记录](https://github.com/mindpin/knowledge-space-net-lib/wiki/openfire-%E8%81%8A%E5%A4%A9%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91)
+
+1. 源码插件开发: [聊天记录](https://github.com/mindpin/knowledge-space-net-lib/wiki/openfire-%E8%81%8A%E5%A4%A9%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91)，或者 [直接下载聊天记录 jar 包](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/chatlogs.jar)
 
 
 ### 其他要求：

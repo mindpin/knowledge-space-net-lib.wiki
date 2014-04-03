@@ -21,7 +21,7 @@
 <h2 id="user_login">用户登录(登陆成功时返回的信息包括用户姓名头像信息)</h2>
 ```
 url
-  /api/account/sign_in
+  /account/sign_in
 method
   post
 params

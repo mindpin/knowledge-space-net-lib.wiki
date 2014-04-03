@@ -11,7 +11,7 @@
 
 1. 安装路径一般会在 /usr/local/openfire 目录下，请确保文件权限，目的是自己开发的jar包可以读取其它目录下面的文件内容. 
 
-1. 通过 openfire web 管理界面，将 服务器 -> 系统属性 下面的  provider.auth.className  属性值修改成  org.jivesoftware.openfire.auth.MyAuthProvider 
+1. 通过 openfire web 管理界面，将 服务器 -> 系统属性 下面的  provider.auth.className  属性值修改成  org.jivesoftware.openfire.auth.MyAuthProvider , 同时将 json.jar, httpcore.jar, httpclient.jar 放在 /usr/local/openfire/lib 目录下，目的是 MyAuthProvider 的运行需要依赖这三个库.
 
 1. 接下来有两种做法，一种 (按步骤 5, 6, 7进行) 是搭建好开发环境，修改 authenticate 方法，自己打包成jar, 另一种 (按 8 步骤) 是自己下载现成的 jar 包
 

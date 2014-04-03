@@ -21,7 +21,7 @@
 
 1. [url xml 文件](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/web-auth-server-conf.xml) , 将该文件放到 /usr/local/openfire/conf ， 主要是用于存放 web server 的登录URL
 
-1. 直接下载 [MyAuthProvider.jar](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/MyAuthProvider.jar) 放到 /usr/local/openfire/lib 下面， 同时下载 [url xml 文件](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/web-auth-server-conf.xml) , 将该文件放到 /usr/local/openfire/conf .
+1. 直接下载 [MyAuthProvider.jar](https://gitcafe.com/arlyxiao/justforim/raw/master/openfire-related/MyAuthProvider.jar) 放到 /usr/local/openfire/lib 下面， 同时下载 [url xml 文件](https://gitcafe.com/arlyxiao/justforim/blob/master/openfire-related/web-auth-server-conf.xml) , 将该文件放到 /usr/local/openfire/conf .
 
 1. 关于 web-auth-server-conf.xml 文件, 有几个需要说明的: <br /><br />
 **文件示例**<br />

@@ -50,7 +50,7 @@
 
 ### Android 客户端：
 
-1. 更新 [gitcafe](https://github.com/mindpin/myim) 客户端代码
+1. 更新 [github](https://github.com/mindpin/myim) 客户端代码
 
 1. 找到 Constants 文件，修改 host 地址
 
